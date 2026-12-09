@@ -796,3 +796,61 @@ header a[aria-current="page"]{text-decoration:underline;text-underline-offset:5p
       url("https://upload.wikimedia.org/wikipedia/commons/0/05/MKE_Skyline.jpg") center 56% / cover no-repeat;
   }
 }
+
+
+/* 2026 homepage redesign: Milwaukee skyline, Heroic Yogi portraits, clear pathways, open Patreon learning. */
+.milwaukee-masthead{position:relative;isolation:isolate;min-height:clamp(260px,34vw,430px);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;background:#5b7892;color:#fff;padding:clamp(20px,3vw,38px) max(5vw,calc((100vw - 1200px)/2)) 26px}
+.milwaukee-masthead-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 54%}
+.milwaukee-masthead-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,23,43,.35),rgba(22,23,43,.03) 42%,rgba(22,23,43,.56))}
+.milwaukee-masthead-top{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.milwaukee-masthead-top>a{display:block;width:min(340px,40vw);background:rgba(255,249,231,.88);padding:9px 16px;border-radius:3px}
+.milwaukee-masthead-top img{display:block;width:100%;height:auto;max-height:94px;object-fit:contain}
+.milwaukee-masthead-top p{margin:0;color:#fff9e8;font-family:Georgia,serif;font-size:clamp(15px,2vw,23px);text-align:right;text-shadow:0 2px 12px #21172b}
+.milwaukee-masthead-copy{margin-top:auto;padding-top:65px;max-width:850px;text-shadow:0 2px 16px rgba(0,0,0,.5)}
+.milwaukee-masthead-copy span{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#ffe6a0}
+.milwaukee-masthead-copy h1{margin:.35rem 0 0;color:#fff9ed;font-family:"Playfair Display SC",Georgia,serif;font-size:clamp(36px,6.2vw,72px);line-height:1.02}
+.milwaukee-photo-credit{position:absolute;right:18px;bottom:7px;margin:0;font-size:10px;color:#fff;text-shadow:0 1px 5px #222}
+.milwaukee-photo-credit a{color:#fff}
+.senses-home-redesign{background:#fbf5e9;color:#33243b}
+.senses-home-redesign .heroic-home-hero{padding:clamp(30px,5vw,64px) 0 18px;background:linear-gradient(180deg,#f7e7c5,#fbf5e9)}
+.senses-home-redesign .heroic-home-hero .heroic-center h2{font-family:"Playfair Display SC",Georgia,serif;color:#42224e;font-size:clamp(42px,6vw,72px);margin:.2em 0}
+.senses-home-redesign .heroic-home-hero .heroic-stage{max-width:1260px;margin:auto}
+.senses-home-redesign .heroic-art-note{text-align:center;margin:8px 18px 0;color:#725f6e;font-size:12px}
+.home-programs,.home-patreon-learning,.home-community-simple,.home-invitation{padding:clamp(46px,7vw,86px) 0}
+.home-section-heading{text-align:center;max-width:820px;margin:0 auto 34px}
+.home-section-heading h2,.home-community-simple h2,.home-invitation h2{font-family:"Playfair Display SC",Georgia,serif;color:#45234f;font-size:clamp(30px,4.3vw,48px);line-height:1.1;margin:.35em 0}
+.home-section-heading>p{max-width:720px;margin:0 auto 20px;line-height:1.65}
+.home-program-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.home-program-card{display:flex;flex-direction:column;min-height:250px;padding:26px 22px 22px;text-decoration:none;color:#fff;border-top:5px solid #e4c36b;box-shadow:0 8px 24px rgba(51,36,59,.1);transition:transform .2s ease}
+.home-program-card:hover{transform:translateY(-4px)}
+.home-program-card.wellness{background:#71864c}.home-program-card.ecology{background:#536c42}.home-program-card.arts{background:#704467}.home-program-card.studies{background:#3d3155}
+.home-program-mark{font-size:30px;color:#ffe6a0}
+.home-program-card h3{font-family:"Playfair Display SC",Georgia,serif;font-size:25px;color:#fff8e9;margin:16px 0 8px}
+.home-program-card p{line-height:1.5;margin:0 0 20px;color:#fff8e9}
+.home-program-card b{margin-top:auto;color:#ffe6a0;font-size:14px}
+.home-patreon-learning{background:#f1e6d2}
+.home-patreon-learning .home-section-heading .button{display:inline-block;margin-top:4px}
+.home-patreon-learning .patreon-post-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.home-patreon-learning .patreon-post-grid>a{display:flex;flex-direction:column;background:#fffaf1;color:#33243b;text-decoration:none;border:1px solid rgba(76,51,79,.13);box-shadow:0 6px 20px rgba(51,36,59,.08);overflow:hidden}
+.home-patreon-learning .patreon-post-grid .patreon-featured-post{grid-column:span 3;display:grid;grid-template-columns:1.15fr 1fr;align-items:center}
+.home-patreon-learning .patreon-post-grid img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.home-patreon-learning .patreon-post-grid .patreon-featured-post img{grid-row:1/5;height:100%;min-height:260px}
+.home-patreon-learning .patreon-post-grid a>span,.home-patreon-learning .patreon-post-grid a>h3,.home-patreon-learning .patreon-post-grid a>p,.home-patreon-learning .patreon-post-grid a>b{margin-left:20px;margin-right:20px}
+.home-patreon-learning .patreon-post-grid a>span{margin-top:20px;color:#7d6230;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.home-patreon-learning .patreon-post-grid h3{font-family:"Playfair Display SC",Georgia,serif;font-size:22px;color:#45234f;margin-top:10px}
+.home-patreon-learning .patreon-post-grid p{line-height:1.5}
+.home-patreon-learning .patreon-post-grid b{margin-top:auto;margin-bottom:20px;color:#68436c}
+.home-community-simple{background:#fffaf1}
+.home-community-simple>.wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,80px);align-items:center}
+.home-community-simple h2{max-width:440px}
+.home-community-simple p{line-height:1.7}
+.home-community-actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.home-invitation{background:#38233f;color:#fff8e9;text-align:center}
+.home-invitation h2{color:#fff8e9}
+.home-invitation .eyebrow{color:#f2d78d}
+.home-invitation-links{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.home-invitation-links a{display:flex;justify-content:space-between;gap:12px;text-align:left;padding:18px;border:1px solid rgba(255,239,192,.4);color:#fff8e9;text-decoration:none}
+.home-invitation-links a span{color:#f2d78d}
+.senses-home-redesign .heroic-home-hero .heroic-center h1{display:none}
+@media(max-width:850px){.home-program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-patreon-learning .patreon-post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-patreon-learning .patreon-post-grid .patreon-featured-post{grid-column:span 2}.home-invitation-links{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.milwaukee-masthead{min-height:255px;padding:18px 5vw 26px}.milwaukee-masthead-top{align-items:flex-start;flex-direction:column;gap:10px}.milwaukee-masthead-top>a{width:190px}.milwaukee-masthead-top img{max-height:58px}.milwaukee-masthead-top p{text-align:left;font-size:15px}.milwaukee-masthead-copy{padding-top:30px}.milwaukee-masthead-copy h1{font-size:clamp(34px,10vw,48px)}.senses-home-redesign .heroic-home-hero{padding-top:26px}.home-program-grid{grid-template-columns:1fr}.home-program-card{min-height:0}.home-patreon-learning .patreon-post-grid{grid-template-columns:1fr}.home-patreon-learning .patreon-post-grid .patreon-featured-post{grid-column:span 1;display:flex}.home-patreon-learning .patreon-post-grid .patreon-featured-post img{min-height:0;height:auto}.home-community-simple>.wrap{grid-template-columns:1fr}.home-invitation-links{grid-template-columns:1fr}}
