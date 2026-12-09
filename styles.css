@@ -765,3 +765,34 @@ header a[aria-current="page"]{text-decoration:underline;text-underline-offset:5p
 .home-photo-hero .home-hero-shade{
   background:linear-gradient(180deg,rgba(31,0,68,.12) 0%,rgba(31,0,68,.28) 100%);
 }
+
+
+/* Schools page · Milwaukee city backdrop */
+.schools-page .pagehero{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(255,250,240,.96) 0%,rgba(255,250,240,.88) 42%,rgba(255,250,240,.34) 100%),
+    linear-gradient(0deg,rgba(50,8,64,.16),rgba(50,8,64,.02)),
+    url("https://upload.wikimedia.org/wikipedia/commons/0/05/MKE_Skyline.jpg") center 56% / cover no-repeat;
+}
+.schools-page .pagehero:after{
+  z-index:-1;
+  border-color:rgba(183,131,18,.34);
+}
+.schools-page .pagehero .wrap{position:relative;z-index:1}
+.schools-page .schools-banner-credit{
+  margin:16px 0 0;
+  color:var(--earth);
+  font:500 9px/1.5 "Cinzel",serif;
+  letter-spacing:.045em;
+}
+.schools-page .schools-banner-credit a{color:inherit;text-underline-offset:3px}
+@media(max-width:650px){
+  .schools-page .pagehero{
+    background:
+      linear-gradient(90deg,rgba(255,250,240,.93),rgba(255,250,240,.76)),
+      url("https://upload.wikimedia.org/wikipedia/commons/0/05/MKE_Skyline.jpg") center 56% / cover no-repeat;
+  }
+}
