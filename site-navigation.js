@@ -5,10 +5,12 @@
   const nav=header.querySelector(".nav");
   if(!nav)return;
   const root=location.pathname.split("/").filter(Boolean).length<=1?"":"../";
-  const links=[["Home","index.html"],["About","about.html"],["Living Truth","community-in-practice.html"],["Schools","schools.html"],["Calendar","calendar.html"],["Impact","impact.html"],["Support","support.html"]];
+  const links=[["Practice","practice.html"],["Learn","learn.html"],["Serve","serve.html"],["Schools","schools.html"],["Library","library.html"],["Calendar","calendar.html"]];
   const current=location.pathname.split("/").pop()||"index.html";
   nav.innerHTML=links.map(([label,href])=>'<a href="'+root+href+'"'+(current===href?' aria-current="page"':'')+'>'+label+'</a>').join("");
   nav.setAttribute("aria-label","Main school navigation");
+  const actions=header.querySelector(".actions");
+  if(actions) actions.innerHTML='<a class="button" href="'+root+'support.html">Support</a>';
   nav.id="site-main-navigation";
   let menu=header.querySelector(".menu");
   if(!menu){
