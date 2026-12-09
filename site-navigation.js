@@ -10,7 +10,7 @@
   nav.innerHTML=links.map(([label,href])=>'<a href="'+root+href+'"'+(current===href?' aria-current="page"':'')+'>'+label+'</a>').join("");
   nav.setAttribute("aria-label","Main school navigation");
   const actions=header.querySelector(".actions");
-  if(actions) actions.innerHTML='<a class="button" href="'+root+'support.html">Support</a>';
+  if(actions) actions.innerHTML='<a class="button" href="'+root+'support.html"'+(current==="support.html"?' aria-current="page"':'')+'>Support</a>';
   nav.id="site-main-navigation";
   let menu=header.querySelector(".menu");
   if(!menu){
