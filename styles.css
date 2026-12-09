@@ -854,3 +854,43 @@ header a[aria-current="page"]{text-decoration:underline;text-underline-offset:5p
 .senses-home-redesign .heroic-home-hero .heroic-center h1{display:none}
 @media(max-width:850px){.home-program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-patreon-learning .patreon-post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-patreon-learning .patreon-post-grid .patreon-featured-post{grid-column:span 2}.home-invitation-links{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.milwaukee-masthead{min-height:255px;padding:18px 5vw 26px}.milwaukee-masthead-top{align-items:flex-start;flex-direction:column;gap:10px}.milwaukee-masthead-top>a{width:190px}.milwaukee-masthead-top img{max-height:58px}.milwaukee-masthead-top p{text-align:left;font-size:15px}.milwaukee-masthead-copy{padding-top:30px}.milwaukee-masthead-copy h1{font-size:clamp(34px,10vw,48px)}.senses-home-redesign .heroic-home-hero{padding-top:26px}.home-program-grid{grid-template-columns:1fr}.home-program-card{min-height:0}.home-patreon-learning .patreon-post-grid{grid-template-columns:1fr}.home-patreon-learning .patreon-post-grid .patreon-featured-post{grid-column:span 1;display:flex}.home-patreon-learning .patreon-post-grid .patreon-featured-post img{min-height:0;height:auto}.home-community-simple>.wrap{grid-template-columns:1fr}.home-invitation-links{grid-template-columns:1fr}}
+
+
+/* Heroic Yogi portrait spread — seven figures arranged as a spacious frame around the central invitation. */
+.senses-home-redesign .heroic-home-hero{padding:clamp(34px,5vw,66px) 0 26px;background:radial-gradient(ellipse at 50% 48%,#51402e 0,#292238 53%,#171626 100%)}
+.senses-home-redesign .heroic-stage{width:min(1500px,97vw);min-height:790px;margin:0 auto;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:260px 290px 220px;gap:14px;align-items:center}
+.senses-home-redesign .heroic-portrait{width:100%;max-width:none;align-self:center;margin:0;text-align:center;transition:transform .25s ease}
+.senses-home-redesign .heroic-portrait img{width:100%;height:clamp(205px,21vw,300px);object-fit:contain;object-position:center bottom;border:0;border-radius:0;background:transparent;box-shadow:none;filter:drop-shadow(0 12px 16px rgba(0,0,0,.34))}
+.senses-home-redesign .heroic-portrait figcaption{padding:8px 2px 0;color:#f0dba9}
+.senses-home-redesign .heroic-portrait strong{font-size:clamp(11px,.95vw,14px);letter-spacing:.08em}
+.senses-home-redesign .heroic-portrait span{font-size:clamp(13px,1.1vw,16px);color:#e8d9c2}
+.senses-home-redesign .portrait-ganesha{grid-column:1;grid-row:1}
+.senses-home-redesign .portrait-shiva{grid-column:2;grid-row:2}
+.senses-home-redesign .portrait-shakti{grid-column:3;grid-row:1}
+.senses-home-redesign .portrait-krishna{grid-column:5;grid-row:1}
+.senses-home-redesign .portrait-hanuman{grid-column:6;grid-row:2}
+.senses-home-redesign .portrait-rama{grid-column:7;grid-row:1}
+.senses-home-redesign .portrait-sita{grid-column:4;grid-row:3}
+.senses-home-redesign .portrait-hanuman img{height:clamp(230px,24vw,330px)}
+.senses-home-redesign .heroic-center{grid-column:3/6;grid-row:2;align-self:stretch;justify-self:stretch;min-width:0;padding:34px clamp(22px,3vw,48px);background:linear-gradient(145deg,#fff3d9,#f2dfbd 62%,#e5c995);border:1px solid #d4ad69;outline:1px solid rgba(248,224,173,.55);outline-offset:-10px;box-shadow:0 20px 48px rgba(0,0,0,.26)}
+.senses-home-redesign .heroic-center h2{font-size:clamp(36px,4vw,60px);margin:8px 0 18px}
+.senses-home-redesign .heroic-center .heroic-invocation{font-size:clamp(17px,1.55vw,22px);line-height:1.42}
+.senses-home-redesign .heroic-center .heroic-mission{margin:18px auto!important}
+.senses-home-redesign .heroic-art-note{color:#e9d9bc;padding:0 16px}
+@media(max-width:1050px) and (min-width:701px){
+ .senses-home-redesign .heroic-stage{min-height:680px;grid-template-rows:220px 270px 190px;gap:9px}
+ .senses-home-redesign .heroic-portrait img{height:clamp(170px,20vw,235px)}
+ .senses-home-redesign .portrait-hanuman img{height:250px}
+ .senses-home-redesign .heroic-center{padding:24px 18px}
+ .senses-home-redesign .heroic-center h2{font-size:38px}
+ .senses-home-redesign .heroic-center .heroic-invocation{font-size:17px}
+ .senses-home-redesign .heroic-center .hero-actions{gap:10px}
+}
+@media(max-width:700px){
+ .senses-home-redesign .heroic-stage{width:min(620px,92vw);min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:18px 14px}
+ .senses-home-redesign .heroic-center{grid-column:1/-1;grid-row:1;min-height:0;padding:42px 24px}
+ .senses-home-redesign .heroic-center h2{font-size:clamp(38px,10vw,54px)}
+ .senses-home-redesign .heroic-center .heroic-invocation{font-size:20px}
+ .senses-home-redesign .heroic-portrait,.senses-home-redesign .portrait-ganesha,.senses-home-redesign .portrait-shiva,.senses-home-redesign .portrait-shakti,.senses-home-redesign .portrait-krishna,.senses-home-redesign .portrait-hanuman,.senses-home-redesign .portrait-rama,.senses-home-redesign .portrait-sita{grid-column:auto;grid-row:auto;width:100%}
+ .senses-home-redesign .heroic-portrait img,.senses-home-redesign .portrait-hanuman img{height:clamp(210px,58vw,300px)}
+}
