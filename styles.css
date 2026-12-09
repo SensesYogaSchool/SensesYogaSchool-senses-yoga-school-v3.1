@@ -732,3 +732,36 @@ header a[aria-current="page"]{text-decoration:underline;text-underline-offset:5p
 .heroic-blog-home .patreon-post-grid>a .patreon-post-thumbnail{border-bottom:3px solid #e6b52b}
 .heroic-blog-home .button{background:#3c5637!important;border-color:#3c5637!important;color:#fff9df!important}
 @media(max-width:700px){.heroic-blog-home{background-position:center top!important;padding-block:55px 70px!important}.heroic-blog-home .blog-heading h2{font-size:clamp(37px,10vw,58px)}.heroic-blog-home .blog-heading .lead{font-size:clamp(19px,5vw,24px);line-height:1.5}.heroic-blog-home .patreon-post-grid>a{min-width:0}}
+
+
+/* 2026-12 · Cloud-sky photo framing
+   Replaces the near-black letterbox areas around contained banner photography
+   with a quiet, luminous sky treatment while leaving the original photos intact. */
+:root{
+  --banner-sky:
+    radial-gradient(ellipse at 18% 28%,rgba(255,255,255,.94) 0 7%,rgba(255,255,255,.48) 16%,transparent 31%),
+    radial-gradient(ellipse at 76% 20%,rgba(255,255,255,.78) 0 8%,rgba(255,255,255,.34) 18%,transparent 34%),
+    radial-gradient(ellipse at 56% 76%,rgba(255,255,255,.66) 0 6%,rgba(255,255,255,.22) 18%,transparent 34%),
+    linear-gradient(155deg,#8db8d0 0%,#c8dce4 46%,#f1e8d7 100%);
+}
+.home-hero-media{
+  background-color:#b9d2df;
+  background-image:var(--banner-sky);
+}
+.home-hero-media img,
+.hero-visual .present-image,
+.hero-visual .tradition-image,
+.impact-main,
+.impact-inset{
+  background-color:#b9d2df;
+  background-image:var(--banner-sky);
+}
+@media(prefers-reduced-motion:no-preference){
+  .home-hero-media{background-attachment:scroll}
+}
+
+
+/* Keep the sky visible in the contained-photo margins; retain gentle contrast for hero text. */
+.home-photo-hero .home-hero-shade{
+  background:linear-gradient(180deg,rgba(31,0,68,.12) 0%,rgba(31,0,68,.28) 100%);
+}
