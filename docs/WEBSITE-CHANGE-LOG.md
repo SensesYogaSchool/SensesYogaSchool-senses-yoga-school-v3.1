@@ -81,7 +81,7 @@ The former title *Hatha Foundations in Dream Therapy* is retained in historical 
 | WEB-005 | Add Yoga Foundations for Dream Healing and preserve predecessor title | specialized-studies.html | Implemented on branch; review pending |
 | WEB-006 | Reconcile Schools of Practice summaries with the program structure | schools.html | Implemented on branch; review pending |
 | WEB-007 | Establish a public Community Documentation index | Library / Serve | Planned; document inventory needed |
-| WEB-008 | Audit and reconcile site-wide navigation | site-navigation.js and page headers | Planned; separate review required |
+| WEB-008 | Reconcile site-wide navigation to visitor pathways; keep Support as a distinct action; preserve active-page states | site-navigation.js and shared-script references | Implemented on branch; browser QA pending |
 
 ## Change record template
 
@@ -139,6 +139,14 @@ Each listing should include a title, date/reporting period, short description, r
 - Initial files reviewed: `index.html`, `practice.html`, `wellness.html`, `schools.html`, `specialized-studies.html`, and `site-navigation.js`.
 - The shared navigation script currently replaces page-level navigation with its own set of links. A separate navigation audit is required before changing the global menu.
 - The current homepage and program pages contain useful existing material; preserve and reconcile rather than rebuild.
+
+## Navigation audit — December 8, 2026
+
+The shared navigation script previously replaced page-level menus with Home, About, Living Truth, Schools, Calendar, Impact, and Support. This did not match the school's established visitor pathways. The shared menu now presents **Practice, Learn, Serve, Schools, Library, and Calendar**, with **Support** as the separate action link. Active-page indication is retained for primary sections and mapped from key subpages (Wellness, Ecology, Creative Arts, Specialized Studies, apprenticeship/catalog pages, volunteer, and field notes) to their parent section. The script preserves the existing responsive menu behavior, Escape-key close behavior, and outside-click close behavior.
+
+Updated pages to load the revised shared script cache version: homepage, Practice, Wellness, Schools, Specialized Studies, Creative Arts, Learn, Serve, Library, Calendar, Volunteer, Academic Catalog, and Field Notes. Impact, Support, Partnerships, About, and Community in Practice should also be checked for cache-version consistency during final review; no content restructuring was made to those pages as part of this navigation pass.
+
+The site already has distinct pages for Practice, Learn, Serve, Schools, Library, Calendar, and Support. About, Impact, and the full Community in Practice timeline remain accessible through page content and footer links rather than crowding the primary menu. A dedicated Community Documentation index remains planned; its document inventory and public permissions must be reviewed before publication.
 
 ## Publication status
 
