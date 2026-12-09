@@ -216,5 +216,5 @@
 <script src="script.js?v=20260924-catalog">
 </script>
 <script>document.querySelectorAll('.archive-filter').forEach(function(button){button.addEventListener('click',function(){var filter=button.dataset.filter,visible=0;document.querySelectorAll('.archive-filter').forEach(function(item){var active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active));});document.querySelectorAll('.journal-entry').forEach(function(entry){var show=filter==='all'||entry.dataset.kind.split(' ').includes(filter);entry.hidden=!show;if(show)visible++;});document.querySelector('.archive-empty').hidden=visible!==0;});});</script>
-<script defer src="site-navigation.js?v=20261105-a"></script></body>
+<script defer src="site-navigation.js?v=20261208-pathways"></script></body>
 </html>
