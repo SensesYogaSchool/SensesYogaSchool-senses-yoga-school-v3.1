@@ -3,6 +3,14 @@
 (() => {
   const page = location.pathname.split("/").pop() || "";
   const configs = {
+    "wellness.html": {
+      current: "wellness",
+      sections: [["wellness-voice-title","Community Voices"],["contribute","Contribute"],["living-curriculum-title","Learning Curriculum"]]
+    },
+    "ecology.html": {
+      current: "ecology",
+      sections: [["yagi","YAGI"],["2027-field-season","2027 Field Season"],["field-placements","Field Placements"],["field-lessons","Field Lessons"],["foodways","Foodways"],["recipes","Recipes"],["living-curriculum-title","Learning Curriculum"]]
+    },
     "creative-arts.html": {
       current: "arts",
       sections: [
@@ -28,7 +36,7 @@
   };
   const config = configs[page];
   if (!config) return;
-  const hero = document.querySelector("main .school-hero");
+  const hero = document.querySelector("main .school-hero, main #yagi");
   if (!hero) return;
 
   if (page === "creative-arts.html") {
