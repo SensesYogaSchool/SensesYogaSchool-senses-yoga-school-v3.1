@@ -7,3 +7,37 @@ header .nav{align-items:center}
 
 /* Keep the Support action available on small screens as well as desktop. */
 @media(max-width:900px){header .actions{display:flex;order:11;flex-basis:100%;justify-content:flex-end;width:100%;padding-top:2px}header .actions .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px}}
+
+
+/* Unified public-site identity: the logo belongs in the shared navigation only. */
+header{position:relative;z-index:30;background:var(--paper,#fffaf0);border-bottom:1px solid var(--line,rgba(50,8,64,.16));}
+header .navbar{width:min(1360px,94vw);min-height:82px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,28px);}
+header .brand{display:flex;align-items:center;flex:0 0 auto;margin:0;}
+header .brand img{display:block;width:auto;height:auto;max-width:160px;max-height:58px;object-fit:contain;}
+header .nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.8vw,26px);flex:1;}
+header .nav a{color:var(--purple,#320840);font-family:"Cinzel",Georgia,serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap;}
+header .nav a:hover,header .nav a[aria-current="page"]{color:var(--gold,#a77a18);text-decoration:underline;text-underline-offset:6px;}
+header .actions{display:flex;align-items:center;flex:0 0 auto;}
+header .actions .button{white-space:nowrap;}
+.milwaukee-sky-banner{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(230px,31vw,390px);overflow:hidden;background:#342b46;color:#fffaf0;padding:clamp(34px,6vw,76px) 5vw;}
+.milwaukee-sky-banner>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 48%;}
+.milwaukee-sky-banner-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(24,13,36,.72),rgba(24,13,36,.28) 65%,rgba(24,13,36,.12));}
+.milwaukee-sky-banner-copy{width:min(1180px,100%);margin:0 auto;text-shadow:0 2px 14px rgba(0,0,0,.35);}
+.milwaukee-sky-banner-copy>span{display:block;color:#f6dfa0;font:600 11px/1.4 "Cinzel",Georgia,serif;letter-spacing:.16em;text-transform:uppercase;}
+.milwaukee-sky-banner-copy h1{max-width:900px;margin:.4rem 0 .6rem;color:#fffaf0;font:600 clamp(2.35rem,6.4vw,5.4rem)/1.03 "Playfair Display SC",Georgia,serif;}
+.milwaukee-sky-banner-copy p{margin:0;color:#fff4d8;font:italic clamp(1.05rem,2vw,1.35rem)/1.4 "Crimson Text",Georgia,serif;letter-spacing:.03em;}
+.milwaukee-sky-banner-credit{position:absolute;right:16px;bottom:8px;margin:0;color:rgba(255,250,240,.82);font:10px/1.3 Georgia,serif;text-shadow:0 1px 5px #21152a;}
+.milwaukee-sky-banner-credit a{color:inherit;}
+@media(max-width:900px){
+ header .navbar{min-height:70px;gap:12px;}
+ header .brand img{max-height:48px;max-width:132px;}
+ header .nav{display:none!important;order:10;flex-basis:100%;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px;background:var(--paper,#fffaf0);border:1px solid var(--line,#ded2bd);border-radius:10px;}
+ header .nav.open{display:flex!important;}
+ header .nav a{display:block;min-height:44px;padding:12px 14px;font-size:13px;}
+ header .menu{display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;min-width:70px;margin-left:auto;border:1px solid var(--purple,#320840);border-radius:7px;background:transparent;color:var(--purple,#320840);font:600 11px/1 "Cinzel",Georgia,serif;letter-spacing:.08em;text-transform:uppercase;}
+ header .actions{display:none!important;}
+ .milwaukee-sky-banner{min-height:260px;padding:38px 7vw;}
+ .milwaukee-sky-banner-copy h1{max-width:15ch;}
+}
+@media(min-width:901px){header .menu{display:none!important;}header .nav{display:flex!important;}}
+@media(max-width:560px){.milwaukee-sky-banner{min-height:245px;background-position:58% center;}.milwaukee-sky-banner-credit{font-size:9px;}}
