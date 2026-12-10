@@ -894,3 +894,45 @@ header a[aria-current="page"]{text-decoration:underline;text-underline-offset:5p
  .senses-home-redesign .heroic-portrait,.senses-home-redesign .portrait-ganesha,.senses-home-redesign .portrait-shiva,.senses-home-redesign .portrait-shakti,.senses-home-redesign .portrait-krishna,.senses-home-redesign .portrait-hanuman,.senses-home-redesign .portrait-rama,.senses-home-redesign .portrait-sita{grid-column:auto;grid-row:auto;width:100%}
  .senses-home-redesign .heroic-portrait img,.senses-home-redesign .portrait-hanuman img{height:clamp(210px,58vw,300px)}
 }
+
+
+/* 2026-12-10 homepage horizontal rhythm, unified Heroic Yogi spread, and illustrated school pathways */
+html,body{max-width:100%;overflow-x:clip}
+.senses-home-redesign{width:100%;max-width:100%;overflow-x:clip}
+.senses-home-redesign>.home-programs>.wrap,
+.senses-home-redesign>.home-patreon-learning>.wrap,
+.senses-home-redesign>.home-community-simple>.wrap,
+.senses-home-redesign>.home-invitation>.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+.heroic-home-hero{padding:clamp(42px,6vw,82px) 0 54px!important;background:linear-gradient(180deg,#f7e7c5 0%,#fbf5e9 100%)!important;color:#33243b}
+.heroic-spread-wrap{width:min(1480px,calc(100% - 48px));margin:0 auto;text-align:center}
+.heroic-spread-wrap>.eyebrow{color:#765d2c;letter-spacing:.16em;text-transform:uppercase}
+.heroic-spread-wrap h2{font:600 clamp(40px,5.2vw,68px)/1.08 "Playfair Display SC",Georgia,serif;color:#42224e;margin:10px 0 20px}
+.heroic-spread-image{display:block;width:100%;height:auto;max-height:clamp(340px,48vw,660px);object-fit:contain;object-position:center;margin:0 auto;filter:drop-shadow(0 14px 22px rgba(42,30,44,.15))}
+.heroic-spread-caption{max-width:780px;margin:18px auto 20px;color:#4a3b4b;font:italic clamp(18px,2vw,23px)/1.5 "Crimson Text",Georgia,serif}
+.heroic-spread-cta{display:inline-flex;margin:4px auto 0}
+.heroic-spread-wrap .heroic-art-note{color:#766879;font-size:12px;margin:22px auto 0;max-width:800px}
+.home-programs{padding-block:clamp(48px,6vw,78px)}
+.home-program-grid{gap:20px}
+.home-program-card{padding:0 0 22px;overflow:hidden;min-height:0;background:#fffaf1!important;color:#33243b!important;border:1px solid rgba(76,51,79,.16);border-top:5px solid #e4c36b;box-shadow:0 8px 24px rgba(51,36,59,.09)}
+.home-program-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(51,36,59,.15)}
+.home-program-image{display:block;width:100%;height:clamp(150px,15vw,220px);object-fit:cover;object-position:center}
+.home-program-card h3{margin:20px 20px 8px;color:#45234f;font-size:clamp(20px,1.8vw,25px)}
+.home-program-card p{margin:0 20px 22px;color:#4c414e;line-height:1.55}
+.home-program-card b{margin:auto 20px 0;color:#68436c}
+.home-program-card.wellness{border-top-color:#c7a13b}
+.home-program-card.ecology{border-top-color:#6d8a50}
+.home-program-card.arts{border-top-color:#94658b}
+.home-program-card.studies{border-top-color:#65547b}
+@media(max-width:1050px){.home-program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-program-image{height:clamp(170px,25vw,240px)}}
+@media(max-width:650px){
+ .senses-home-redesign>.home-programs>.wrap,.senses-home-redesign>.home-patreon-learning>.wrap,.senses-home-redesign>.home-community-simple>.wrap,.senses-home-redesign>.home-invitation>.wrap{width:calc(100% - 32px)}
+ .heroic-spread-wrap{width:calc(100% - 28px)}
+ .heroic-spread-image{max-height:none;width:calc(100% + 16px);max-width:none;margin-inline:-8px}
+ .home-program-grid{grid-template-columns:1fr;gap:18px}
+ .home-program-image{height:220px}
+ .home-program-card{display:grid;grid-template-columns:38% minmax(0,1fr);grid-template-rows:auto auto 1fr;align-items:start;padding:0 0 16px}
+ .home-program-image{grid-column:1;grid-row:1/5;height:100%;min-height:200px}
+ .home-program-card h3{grid-column:2;margin:17px 16px 6px}
+ .home-program-card p{grid-column:2;margin:0 16px 12px;font-size:15px}
+ .home-program-card b{grid-column:2;margin:0 16px}
+}
