@@ -176,7 +176,7 @@ if (!hasHonorGate && savedMusic.playing) playBackgroundSong();
 const musicChoice = document.querySelector('#honor-music-choice');
 if (musicChoice && savedMusic.playing) musicChoice.checked = true;
 
-if (honorGate && honorOrb && honorText && honorEnter && !document.querySelector('#invocation-open')) {
+if (honorGate && honorOrb && honorText && honorEnter && !document.querySelector('#invocation-open') && !honorGate.hidden) {
   document.body.classList.add('honor-open');
   honorGate.setAttribute('aria-label', 'Enter Senses Yoga School');
   const background = [...document.body.children].filter(el => el !== honorGate);
