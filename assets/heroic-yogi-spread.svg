@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1800 680" role="img" aria-labelledby="title desc">
+<title id="title">The Heroic Yogi — seven archetypes</title><desc id="desc">A single, balanced panoramic composition of the seven existing school archetype illustrations.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e8c8" stop-opacity=".08"/><stop offset="1" stop-color="#d7bb8c" stop-opacity=".18"/></linearGradient></defs>
+<rect width="1800" height="680" rx="18" fill="url(#bg)"/>
+<g opacity=".98">
+<image xlink:href="heroic-ganesha-portrait.webp" x="20" y="78" width="230" height="570" preserveAspectRatio="xMidYMax meet"/>
+<image xlink:href="heroic-shiva-portrait.webp" x="260" y="40" width="230" height="610" preserveAspectRatio="xMidYMax meet"/>
+<image xlink:href="heroic-shakti-portrait.webp" x="500" y="62" width="230" height="588" preserveAspectRatio="xMidYMax meet"/>
+<image xlink:href="heroic-krishna-portrait.webp" x="740" y="38" width="230" height="612" preserveAspectRatio="xMidYMax meet"/>
+<image xlink:href="heroic-hanuman-portrait.webp" x="980" y="60" width="260" height="590" preserveAspectRatio="xMidYMax meet"/>
+<image xlink:href="heroic-rama-portrait.webp" x="1250" y="48" width="230" height="602" preserveAspectRatio="xMidYMax meet"/>
+<image xlink:href="heroic-sita-portrait.webp" x="1510" y="72" width="250" height="578" preserveAspectRatio="xMidYMax meet"/>
+</g></svg>
