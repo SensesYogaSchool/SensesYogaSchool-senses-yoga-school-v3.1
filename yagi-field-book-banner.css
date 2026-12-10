@@ -1,5 +1,5 @@
-/* YAGI Field Book: accessible, mobile-first title treatment. The existing field film poster remains the fallback until the supplied Garden Park collage is added as a repository image asset. */
-.field-world{position:relative;isolation:isolate;min-height:clamp(540px,68vh,760px);background-position:center;background-size:cover;color:#fffaf0}
+/* YAGI Garden Park Field Book banner — school-supplied photo collage. */
+.field-world{position:relative;isolation:isolate;min-height:clamp(540px,68vh,760px);background-image:url('assets/yagi-garden-park-banner.svg');background-position:center;background-size:cover;background-repeat:no-repeat;color:#fffaf0}
 .field-world::after{z-index:0;background:linear-gradient(90deg,rgba(13,35,24,.88),rgba(13,35,24,.68) 62%,rgba(13,35,24,.15)),linear-gradient(0deg,rgba(13,35,24,.4),transparent 65%)}
 .field-world-inner{position:relative;z-index:1;width:min(100%,1050px);margin:0 auto;padding:clamp(4rem,8vw,7rem) 1.4rem clamp(3rem,6vw,4rem)}
 .field-world .eyebrow{color:#ead8a7;font-weight:600}
@@ -8,7 +8,7 @@
 .field-world p{max-width:650px;color:#fffaf0;font-size:clamp(1rem,2vw,1.18rem);line-height:1.7;text-shadow:0 1px 10px rgba(0,0,0,.4)}
 .field-world-actions a{background:rgba(22,44,30,.88);border-color:#dfbd68;color:#fffaf0}
 .field-world-actions a:hover{background:#e0bd69;color:#1c3024}
-@media(max-width:600px){.field-world{min-height:600px;background-position:58% center}.field-world::after{background:linear-gradient(0deg,rgba(13,35,24,.96),rgba(13,35,24,.78) 52%,rgba(13,35,24,.12))}.field-world-inner{padding:14rem 1rem 2rem}.field-world h1{font-size:clamp(2.6rem,11vw,3.7rem);line-height:1.02}.field-world h2{font-size:1.35rem!important}.field-world p{font-size:1rem;line-height:1.55}.field-world-actions{gap:.6rem}.field-world-actions a{font-size:.9rem;padding:.7rem .85rem}}
+@media(max-width:600px){.field-world{min-height:720px;background-image:url('assets/yagi-garden-park-banner-mobile.svg');background-position:center top;background-size:100% auto}.field-world::after{background:linear-gradient(0deg,rgba(13,35,24,.96),rgba(13,35,24,.78) 52%,rgba(13,35,24,.12))}.field-world-inner{padding:14rem 1rem 2rem}.field-world h1{font-size:clamp(2.6rem,11vw,3.7rem);line-height:1.02}.field-world h2{font-size:1.35rem!important}.field-world p{font-size:1rem;line-height:1.55}.field-world-actions{gap:.6rem}.field-world-actions a{font-size:.9rem;padding:.7rem .85rem}}
 .sherman-community-gallery{padding:clamp(2.5rem,6vw,4.5rem) 0;background:#f2eadb;border-block:1px solid #ddcda9}
 .sherman-community-gallery .wrap{max-width:1160px}
 .sherman-community-gallery .eyebrow{color:#8b6a2d;letter-spacing:.15em;text-transform:uppercase}
