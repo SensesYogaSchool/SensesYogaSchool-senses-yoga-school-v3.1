@@ -6,9 +6,10 @@
   if(!navbar)return;
   const depth=location.pathname.split("/").filter(Boolean).length-(location.pathname.endsWith("/")?0:1);
   const root="../".repeat(Math.max(0,depth));
-  const links=[["Practice","practice.html"],["Learn","learn.html"],["Serve","serve.html"],["Schools","schools.html"],["Library","library.html"],["Calendar","calendar.html"]];
+  const links=[["Practice","practice.html"],["Programs & Workshops","programs-workshops.html"],["Learn","learn.html"],["Serve","serve.html"],["Schools","schools.html"],["Library","library.html"],["Calendar","calendar.html"]];
   const current=location.pathname.split("/").filter(Boolean).pop()||"index.html";
   const activePage={
+    "programs-workshops.html":"programs-workshops.html",
     "wellness.html":"schools.html","ecology.html":"schools.html","creative-arts.html":"schools.html","specialized-studies.html":"schools.html",
     "lead.html":"learn.html","catalog.html":"learn.html","apprenticeship-placements.html":"learn.html","heroic-yogi-apprenticeship.html":"learn.html",
     "volunteer.html":"serve.html","yagi.html":"serve.html","field-notes.html":"library.html","field-book.html":"library.html"
