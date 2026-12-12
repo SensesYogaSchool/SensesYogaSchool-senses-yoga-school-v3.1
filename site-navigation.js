@@ -6,13 +6,13 @@
   if(!navbar)return;
   const depth=location.pathname.split("/").filter(Boolean).length-(location.pathname.endsWith("/")?0:1);
   const root="../".repeat(Math.max(0,depth));
-  const links=[["Practice","practice.html"],["Programs & Workshops","programs-workshops.html"],["Learn","learn.html"],["Serve","serve.html"],["Schools","schools.html"],["Library","library.html"],["Calendar","calendar.html"]];
+  const links=[["Discover","index.html"],["Academics","schools.html"],["Library","library.html"],["Campus","calendar.html"],["Impact","impact.html"],["Support","support.html"]];
   const current=location.pathname.split("/").filter(Boolean).pop()||"index.html";
   const activePage={
-    "programs-workshops.html":"programs-workshops.html",
-    "wellness.html":"schools.html","ecology.html":"schools.html","creative-arts.html":"schools.html","specialized-studies.html":"schools.html",
-    "lead.html":"learn.html","catalog.html":"learn.html","apprenticeship-placements.html":"learn.html","heroic-yogi-apprenticeship.html":"learn.html",
-    "volunteer.html":"serve.html","yagi.html":"serve.html","field-notes.html":"library.html","field-book.html":"library.html"
+    "practice.html":"calendar.html","programs-workshops.html":"calendar.html","join.html":"calendar.html","about.html":"index.html","community-in-practice.html":"index.html",
+    "wellness.html":"schools.html","ecology.html":"schools.html","creative-arts.html":"schools.html","specialized-studies.html":"schools.html","heroic-yogi-apprenticeship.html":"schools.html",
+    "lead.html":"schools.html","catalog.html":"schools.html","apprenticeship-placements.html":"schools.html",
+    "volunteer.html":"calendar.html","serve.html":"calendar.html","yagi.html":"schools.html","field-notes.html":"library.html","field-book.html":"library.html"
   }[current]||current;
   let brand=navbar.querySelector(".brand");
   if(!brand){
@@ -30,7 +30,7 @@
   nav.setAttribute("aria-label","Main school navigation");nav.id="site-main-navigation";
   let actions=navbar.querySelector(".actions");
   if(!actions){actions=document.createElement("div");actions.className="actions";navbar.append(actions);}
-  actions.innerHTML='<a class="button" href="'+root+'support.html">Support</a>';
+  actions.innerHTML="";actions.hidden=true;
   let menu=navbar.querySelector(".menu");
   if(!menu){menu=document.createElement("button");menu.className="menu";navbar.insertBefore(menu,nav);}
   const fresh=menu.cloneNode(false);fresh.textContent="Menu";fresh.type="button";fresh.setAttribute("aria-expanded","false");fresh.setAttribute("aria-controls",nav.id);fresh.setAttribute("aria-label","Open navigation menu");menu.replaceWith(fresh);
