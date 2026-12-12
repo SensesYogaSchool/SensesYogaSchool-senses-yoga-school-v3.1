@@ -6,7 +6,7 @@
   if(!navbar)return;
   const depth=location.pathname.split("/").filter(Boolean).length-(location.pathname.endsWith("/")?0:1);
   const root="../".repeat(Math.max(0,depth));
-  const links=[["Discover","index.html"],["Academics","schools.html"],["Library","library.html"],["Campus","calendar.html"],["Impact","impact.html"],["Support","support.html"]];
+  const links=[["Discover","index.html"],["Schools","schools.html"],["Library","library.html"],["Campus","calendar.html"],["Impact","impact.html"],["Support","support.html"]];
   const current=location.pathname.split("/").filter(Boolean).pop()||"index.html";
   const activePage={
     "practice.html":"calendar.html","programs-workshops.html":"calendar.html","join.html":"calendar.html","about.html":"index.html","community-in-practice.html":"index.html",
@@ -31,6 +31,9 @@
   let actions=navbar.querySelector(".actions");
   if(!actions){actions=document.createElement("div");actions.className="actions";navbar.append(actions);}
   actions.innerHTML="";actions.hidden=true;actions.style.display="none";
+  const footerNav=document.querySelector('footer nav[aria-label="Footer navigation"], footer nav');
+  if(footerNav){const schoolLink=footerNav.querySelector('a[href$="schools.html"]');if(schoolLink)schoolLink.textContent="Schools";}
+
   let menu=navbar.querySelector(".menu");
   if(!menu){menu=document.createElement("button");menu.className="menu";navbar.insertBefore(menu,nav);}
   const fresh=menu.cloneNode(false);fresh.textContent="Menu";fresh.type="button";fresh.setAttribute("aria-expanded","false");fresh.setAttribute("aria-controls",nav.id);fresh.setAttribute("aria-label","Open navigation menu");menu.replaceWith(fresh);
