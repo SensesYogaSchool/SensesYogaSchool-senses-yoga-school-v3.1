@@ -27,14 +27,18 @@ Photography/watermark attribution visible in source imagery: Twisted Muse.
 - `selected-20.jpg` ← `SensesYoga_TonedBodyFitness_SummerSeries_FreeAssistAnyssaCamacho_TwistedMuse_HealthWellness (68)_websize.jpg`
 - `selected-21.jpg` ← `YogaSenses_TwistedMuse_LuanSeguim_AnyssaCamacho (261)_websize.jpg`
 
+## Homepage composition
+
+The homepage uses `selected-11.jpg` once as the large community-practice banner above “Practice becomes real in community.” The Heroic Yogi feature uses the locally hosted `assets/heroic-yogi-spread.svg`. Do not reuse `selected-11.jpg` as a separate Yoga For Life program-card image. Keep the four Schools of Practice cards primarily typographic and use their own relevant, distinct imagery only when needed.
+
 ## Page opening photographs
 
 The full photographs appear as dedicated banners alongside the separate traditional artwork and manuscript sections. The selected images come from the V3 website visual archive; the originals remain in Drive.
 
 | Page | Photograph | Subject |
 | --- | --- | --- |
-| Home | `selected-11.jpg` | Large outdoor community class |
-| Practice | `selected-08.jpg` | Sherman Phoenix community class |
+| Home | `selected-11.jpg` | Large outdoor community class; single homepage community banner |
+| Practice | `selected-08.jpg` | Community class; Practice page opening banner |
 | Learn | `selected-07.jpg` | Embodied study in practice |
 | Schools | `selected-16.jpg` | Group practice in a public space |
 | Serve | `selected-14.jpg` | Seedling care |
