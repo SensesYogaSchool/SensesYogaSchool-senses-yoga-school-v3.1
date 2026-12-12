@@ -48,3 +48,29 @@ header .actions .button{white-space:nowrap;}
 .page-jump-nav a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid rgba(50,8,64,.22);border-radius:999px;color:var(--purple,#320840);text-decoration:none;font:600 10px/1.3 "Cinzel",Georgia,serif;letter-spacing:.06em;text-transform:uppercase}
 .page-jump-nav a:hover,.page-jump-nav a:focus-visible{background:var(--yellow,#fac700);color:#24172d;outline:2px solid var(--purple,#320840);outline-offset:2px}
 @media(max-width:650px){.page-jump-nav{position:static;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.page-jump-nav a{white-space:nowrap}}
+
+
+/* Shared school/program quick-navigation: one responsive bar on every public page. */
+header .nav{gap:clamp(9px,1.25vw,20px)}
+header .nav>a,header .nav-dropdown>summary{display:inline-flex;align-items:center;min-height:44px;color:var(--purple,#320840);font:600 10px/1.3 "Cinzel",Georgia,serif;letter-spacing:.075em;text-transform:uppercase;text-decoration:none;white-space:nowrap;cursor:pointer}
+header .nav-dropdown{position:relative;display:flex;align-items:center}
+header .nav-dropdown>summary{list-style:none}
+header .nav-dropdown>summary::-webkit-details-marker{display:none}
+header .nav-dropdown>summary::after{content:"⌄";font:600 14px/1 sans-serif;margin-left:5px}
+header .nav-dropdown[data-current="true"]>summary,header .nav>a[aria-current="page"]{color:var(--gold,#a77a18);text-decoration:underline;text-underline-offset:6px}
+header .nav-dropdown-menu{position:absolute;top:calc(100% - 2px);left:0;z-index:60;display:none;min-width:245px;padding:8px;background:var(--paper,#fffaf0);border:1px solid var(--line,#ded2bd);border-radius:10px;box-shadow:0 12px 28px rgba(30,16,38,.16)}
+header .nav-dropdown[open] .nav-dropdown-menu{display:grid;gap:2px}
+header .nav-dropdown-menu a{display:block;padding:11px 13px;border-radius:6px;color:var(--purple,#320840);font:500 12px/1.4 "Crimson Text",Georgia,serif;text-decoration:none;white-space:normal}
+header .nav-dropdown-menu a:hover,header .nav-dropdown-menu a:focus-visible{background:rgba(250,199,0,.2);outline:2px solid var(--purple,#320840);outline-offset:1px}
+header .nav-dropdown-menu a[aria-current="page"]{font-weight:700;background:rgba(250,199,0,.16)}
+.page-jump-nav{top:82px}
+@media(max-width:900px){
+ header .nav{gap:0}
+ header .nav>a,header .nav-dropdown{width:100%}
+ header .nav>a,header .nav-dropdown>summary{display:flex;justify-content:space-between;min-height:46px;padding:12px 14px;font-size:12px}
+ header .nav-dropdown{display:block}
+ header .nav-dropdown-menu{position:static;min-width:0;margin:0 8px 8px 14px;box-shadow:none;border-radius:8px}
+ header .nav-dropdown-menu a{min-height:42px;padding:11px 14px}
+ .page-jump-nav{top:0}
+}
+@media(prefers-reduced-motion:reduce){header .nav-dropdown-menu{scroll-behavior:auto}}
