@@ -13,6 +13,9 @@ Use the founder-approved V3 photo manifest as the page assignment register. The 
 
 Long pages should include a compact, page-specific in-page navigation row beneath the opening banner when it materially improves access to sections. Keep these shortcuts separate from the six shared primary navigation links. The six primary links remain Discover, Academics, Library, Campus, Impact, and Support; the shared script must not replace these with a second competing menu.
 
+## Automatic section shortcuts
+Long pages with four or more primary sections should expose a compact in-page shortcut row derived from their top-level section headings. Do not add a second manual shortcut row when one is already present. Keep the homepage exempt; its section hierarchy should remain editorial rather than becoming a second navigation menu. Keep the shared six-link navigation unchanged.
+
 ## Three participation pathways
 - Learning: structured programs, practice, study, mentorship, and approved apprenticeship learning.
 - Connection: informal community activities, including chess gatherings. These are for belonging and interaction, not academic credit.
