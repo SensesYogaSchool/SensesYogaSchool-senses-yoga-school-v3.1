@@ -30,7 +30,7 @@
   nav.setAttribute("aria-label","Main school navigation");nav.id="site-main-navigation";
   let actions=navbar.querySelector(".actions");
   if(!actions){actions=document.createElement("div");actions.className="actions";navbar.append(actions);}
-  actions.innerHTML="";actions.hidden=true;
+  actions.innerHTML="";actions.hidden=true;actions.style.display="none";
   let menu=navbar.querySelector(".menu");
   if(!menu){menu=document.createElement("button");menu.className="menu";navbar.insertBefore(menu,nav);}
   const fresh=menu.cloneNode(false);fresh.textContent="Menu";fresh.type="button";fresh.setAttribute("aria-expanded","false");fresh.setAttribute("aria-controls",nav.id);fresh.setAttribute("aria-label","Open navigation menu");menu.replaceWith(fresh);
@@ -40,4 +40,25 @@
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){setOpen(false);fresh.focus();}});
   document.addEventListener("click",e=>{if(nav.classList.contains("open")&&!header.contains(e.target))setOpen(false);});
   if(window.matchMedia){const mq=window.matchMedia("(min-width: 901px)");mq.addEventListener?.("change",e=>{if(e.matches)setOpen(false);});}
+  // Generate concise section shortcuts on long pages, using only top-level section headings.
+  const main=document.querySelector("main");
+  if(main&&!main.classList.contains("senses-home-redesign")&&!main.querySelector(".page-jump-nav")){
+    const pageSections=[...main.querySelectorAll(":scope > section")];
+    const sectionItems=pageSections.map(section=>{
+      const heading=section.querySelector(":scope > .wrap > h2, :scope > .wrap > .home-section-heading > h2, :scope > h2");
+      if(!heading)return null;
+      const label=(heading.textContent||"").replace(/\s+/g," ").trim();
+      if(!label)return null;
+      if(!section.id)section.id="section-"+label.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,42);
+      return {section,label};
+    }).filter(Boolean);
+    if(sectionItems.length>=4){
+      const shortcuts=document.createElement("nav");
+      shortcuts.className="page-jump-nav";
+      shortcuts.setAttribute("aria-label","On this page");
+      shortcuts.innerHTML=sectionItems.slice(0,7).map(({section,label})=>'<a href="#'+section.id+'">'+label+'</a>').join("");
+      const firstSection=pageSections[0];
+      if(firstSection)firstSection.after(shortcuts);else main.prepend(shortcuts);
+    }
+  }
 })();
