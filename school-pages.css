@@ -73,3 +73,59 @@
 @media(prefers-reduced-motion:reduce){
   #field-mentorship.field-mentorship-photo::before{transform:none}
 }
+
+
+/* School of Prakṛti: ecological field image behind the pathway information. */
+.prakriti-paths{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:#193323;
+  color:#fff9eb;
+}
+.prakriti-paths::before{
+  content:"";
+  position:absolute;
+  z-index:-2;
+  inset:-12px;
+  background-image:url("assets/yagi-food-not-bombs.webp");
+  background-position:center 48%;
+  background-size:cover;
+  filter:blur(4px);
+  transform:scale(1.025);
+}
+.prakriti-paths::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  background:linear-gradient(115deg,rgba(14,38,26,.88),rgba(17,45,29,.76) 52%,rgba(22,39,25,.84));
+  pointer-events:none;
+}
+.prakriti-paths>.wrap{position:relative;z-index:1}
+.prakriti-paths .eyebrow{color:#f2d58c}
+.prakriti-paths h2,.prakriti-paths>.wrap>p{color:#fff9eb}
+.prakriti-paths .cards{gap:1.25rem}
+.prakriti-paths .cards>.card{
+  background:rgba(255,250,240,.96);
+  border:1px solid rgba(250,199,0,.5);
+  box-shadow:0 12px 34px rgba(0,0,0,.22);
+  color:#24182a;
+  backdrop-filter:blur(3px);
+}
+.prakriti-paths .cards>.card h3,
+.prakriti-paths .cards>.card p{color:#24182a}
+.prakriti-paths .cards>.card .num,
+.prakriti-paths .cards>.card strong{color:#654b12}
+.prakriti-paths .cards>.card:focus-visible{
+  outline:3px solid #fac700;
+  outline-offset:4px;
+}
+@media(max-width:700px){
+  .prakriti-paths::before{background-position:58% center;filter:blur(5px)}
+  .prakriti-paths::after{background:rgba(14,38,26,.84)}
+  .prakriti-paths .cards{gap:1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .prakriti-paths::before{transform:none}
+}
