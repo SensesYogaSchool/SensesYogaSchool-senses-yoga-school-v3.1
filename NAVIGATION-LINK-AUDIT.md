@@ -20,7 +20,7 @@ The four Schools of Practice are organized under Academics. Program and particip
 ## Changes made
 
 - Replaced the competing Schools / Programs dropdown system with the approved six-section navigation.
-- Standardized static header markup on all 34 public pages and the apprentice portal. The 404 fallback also now has the shared navigation.
+- Standardized static header and footer markup on all 34 public pages and the apprentice portal. The 404 fallback also now has the shared navigation and footer.
 - Removed legacy navigation mutations from `script.js` that added a separate Our Journey / Connect menu and extra mobile links.
 - Updated `site-navigation.js` to set the active primary section, provide an accessible mobile menu, add compact in-page shortcuts on long pages, and normalize the shared footer navigation.
 - Removed the old duplicate brand wordmark injection so the approved logo remains the single shared masthead identity.
@@ -33,7 +33,7 @@ The four Schools of Practice are organized under Academics. Program and particip
 
 ## Source-level checks completed
 
-- Checked the primary navigation markup across all 34 public pages and the private portal: each has the same six labels and destinations.
+- Checked the primary header and footer navigation markup across all 34 public pages and the private portal: each has the same six labels and destinations.
 - Checked internal HTML links across those pages against the repository route inventory: no missing local HTML destinations were found.
 - Checked same-page fragment links: no missing target IDs were found.
 - Checked key cross-page anchors for the school pages, practice, volunteer intake, partnerships, Dream Connections, and the YAGI field sections.
@@ -52,7 +52,7 @@ The remaining live checks are:
 - Desktop and mobile visual behavior, including menu open/close, keyboard focus, and page-shortcut scrolling.
 - Production deployment and cache propagation. Repository commits alone do not prove that the live website has updated.
 
-The web retrieval check could not open several dynamic third-party destinations (including Typeform, Patreon, Givebutter, and Google Calendar). That is an access limitation of the checker, not evidence that those links are broken. They remain unverified until tested in a normal browser.
+The web retrieval check could not open several dynamic third-party destinations (including Typeform, Patreon, Givebutter, and Google Calendar). That is an access limitation of the checker, not evidence that those links are broken. They remain unverified until tested in a normal browser. The live-site crawl showed the new six-link header on the homepage and Academics page, but still returned an older header/footer on Calendar; production cache/deployment propagation is therefore not yet confirmed.
 
 ## Maintenance rule
 
