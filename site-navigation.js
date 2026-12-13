@@ -66,7 +66,7 @@
   document.addEventListener("click",event=>{
     if(!header.contains(event.target))setOpen(false);
   });
-  const desktop=window.matchMedia("(min-width: 901px)");
+  const desktop=window.matchMedia("(min-width: 1021px)");
   const handleBreakpoint=event=>{if(event.matches)setOpen(false);};
   desktop.addEventListener?.("change",handleBreakpoint);
 
