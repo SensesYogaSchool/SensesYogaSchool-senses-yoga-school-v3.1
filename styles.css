@@ -992,3 +992,84 @@ html,body{max-width:100%;overflow-x:clip}
  .heroic-vishwakarma-copy .heroic-pathway-length{font-size:23px}
  .heroic-vishwakarma-copy .heroic-spread-caption{font-size:18px;margin-bottom:18px}
 }
+
+
+/* Heroic Yogi devotional image banner — shared by homepage and apprenticeship page. */
+.heroic-apprenticeship-banner{
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  align-items:center;
+  min-height:clamp(420px,46vw,620px);
+  overflow:hidden;
+  padding:clamp(54px,8vw,104px) 0;
+  background:#24172d;
+  color:#fff8e8;
+}
+.heroic-apprenticeship-background{
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  object-fit:cover;
+  object-position:center 45%;
+}
+.heroic-apprenticeship-shade{
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(90deg,rgba(31,17,38,.88) 0%,rgba(36,20,40,.76) 32%,rgba(36,20,40,.34) 61%,rgba(36,20,40,.08) 100%),linear-gradient(0deg,rgba(27,16,32,.18),transparent 48%);
+  pointer-events:none;
+}
+.heroic-apprenticeship-copy{
+  position:relative;
+  z-index:1;
+  width:min(1180px,90vw);
+  margin-inline:auto;
+  text-shadow:0 2px 16px rgba(0,0,0,.36);
+}
+.heroic-apprenticeship-copy .eyebrow{
+  color:#f4d98d;
+  letter-spacing:.16em;
+}
+.heroic-apprenticeship-copy h1{
+  max-width:760px;
+  margin:.45rem 0 .8rem;
+  color:#fff3d4;
+  font:600 clamp(42px,6.4vw,82px)/1.02 "Playfair Display SC",Georgia,serif;
+}
+.heroic-apprenticeship-copy .lead{
+  max-width:660px;
+  color:#fff8e9;
+  font:italic clamp(21px,2.5vw,30px)/1.3 "Crimson Text",Georgia,serif;
+}
+.heroic-apprenticeship-copy p:not(.lead){
+  max-width:640px;
+  color:#fff6e4;
+  font-size:clamp(16px,1.5vw,19px);
+  line-height:1.6;
+}
+.heroic-apprenticeship-copy .button{
+  margin-top:.65rem;
+  background:#e9c56d;
+  color:#2c1834;
+  border:1px solid #f8e6ac;
+  text-shadow:none;
+}
+@media(max-width:700px){
+  .heroic-apprenticeship-banner{
+    min-height:560px;
+    align-items:flex-end;
+    padding:42px 0 34px;
+  }
+  .heroic-apprenticeship-background{object-position:57% center}
+  .heroic-apprenticeship-shade{
+    background:linear-gradient(0deg,rgba(28,15,35,.94) 0%,rgba(34,19,40,.84) 43%,rgba(34,19,40,.22) 100%);
+  }
+  .heroic-apprenticeship-copy{width:calc(100% - 40px)}
+  .heroic-apprenticeship-copy h1{font-size:clamp(39px,11vw,58px)}
+  .heroic-apprenticeship-copy .lead{font-size:23px}
+}
