@@ -69,9 +69,9 @@
     const items=sections.map(section=>{
       const heading=section.querySelector(":scope > .wrap h2, :scope > h2");
       if(!heading)return null;
-      const full=(heading.textContent||"").replace(/\\s+/g," ").trim();
+      const full=(heading.textContent||"").replace(/\s+/g," ").trim();
       if(!full)return null;
-      if(!section.id)section.id="section-"+full.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,42);
+      if(!section.id)section.id="section-"+full.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,42);
       const label=section.dataset.navLabel||full;
       return {section,label:label.length>34?label.slice(0,31).trim()+"…":label};
     }).filter(Boolean);
