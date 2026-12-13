@@ -8,7 +8,7 @@
 
 Every audited page now has the same six primary destinations:
 
-1. Discover — `index.html`
+1. Discover — `/` (canonical homepage; `/index.html` redirects to `/`)
 2. Academics — `schools.html`
 3. Library — `library.html`
 4. Campus — `calendar.html`
@@ -29,6 +29,7 @@ The four Schools of Practice are organized under Academics. Program and particip
 - Kept `apprentice-login.html` out of the public sitemap and marked it `noindex,nofollow`. Its premature sign-in form was removed because the private workspace is still in preparation; the page now states the actual availability.
 - Changed the public apprenticeship link label to “Apprentice Portal · In Preparation”.
 - Replaced the legacy internal link `https://www.sensesyoga.org/about/educational-offerings` with the current `practice.html` destination. The 404 fallback retains a redirect for visitors who use the old route.
+- Changed all Discover and home-logo links to the canonical site root (`/`) and added a canonical URL plus redirect from `/index.html` to `/` to prevent visitors landing on a stale duplicate homepage.
 - Removed literal placeholder values (`session_id=xxxxx`, `season=xxxxx`) from the Dream Connections Typeform link.
 
 ## Source-level checks completed
@@ -39,6 +40,9 @@ The four Schools of Practice are organized under Academics. Program and particip
 - Checked key cross-page anchors for the school pages, practice, volunteer intake, partnerships, Dream Connections, and the YAGI field sections.
 - Verified the linked local stylesheet destinations and the linked local image destinations inspected during this pass, including the YAGI health-fair gallery, Nāda images, selected program photographs, and school logo.
 - Checked the sitemap against the public route inventory. The 404 page and private apprentice portal are intentionally excluded.
+- Verified the six website-linked Typeform IDs against the connected Typeform account: Community Session RSVP (`Wn0eH4TJ`), Session Check-In (`qcnX3dEa`), Session Check-Out (`H0I7PtGT`), Volunteer Interest (`qrLUNvPa`), Dream Connections — Areas of Interest (`iUFHwM75`), and Dream Master — Developer Interest List (`VWe8kQVI`) are present and marked public.
+- Verified the three Givebutter campaigns linked from the website are present as public, active campaigns: Community Wellness & Accessibility Fund; Sponsor a Season of Yoga For Life; and Cultivate Community Through YAGI.
+- Verified the public calendar ID used by the website (`adminsensesyogaschool@gmail.com`) is present in the connected Admin Google Calendar account, with the calendar timezone set to America/Chicago.
 
 ## Items that still require a real browser click-through
 
@@ -52,7 +56,7 @@ The remaining live checks are:
 - Desktop and mobile visual behavior, including menu open/close, keyboard focus, and page-shortcut scrolling.
 - Production deployment and cache propagation. Repository commits alone do not prove that the live website has updated.
 
-The web retrieval check could not open several dynamic third-party destinations (including Typeform, Patreon, Givebutter, and Google Calendar). That is an access limitation of the checker, not evidence that those links are broken. They remain unverified until tested in a normal browser. The live-site crawl showed the new six-link header on the homepage and Academics page, but still returned an older header/footer on Calendar; production cache/deployment propagation is therefore not yet confirmed.
+The web retrieval check could not open several dynamic third-party destinations (including Patreon, Google Drive / Docs, and the embedded Google Calendar URL). The Typeform and Givebutter records and the connected public calendar ID were separately verified through their connected services. This still does not prove that every external link opens correctly in an ordinary browser or that each form can be submitted. The live-site crawl showed the new six-link header on the homepage and Academics page, but still returned an older header/footer on Calendar; production cache/deployment propagation is therefore not yet confirmed.
 
 ## Maintenance rule
 
