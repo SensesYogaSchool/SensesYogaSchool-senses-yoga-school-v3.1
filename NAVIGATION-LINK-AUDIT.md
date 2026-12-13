@@ -35,6 +35,7 @@ The four Schools of Practice are organized under Academics. Program and particip
 ## Source-level checks completed
 
 - Checked the primary header and footer navigation markup across all 34 public pages and the private portal: each has the same six labels and destinations.
+- Performed live click-throughs from the homepage to the six primary sections, and from Academics to all four Schools of Practice. Wellness links to Partnerships and Campus, Ecology links to YAGI and Specialized Studies, and Creative Arts also resolved in the live crawl.
 - Checked internal HTML links across those pages against the repository route inventory: no missing local HTML destinations were found.
 - Checked same-page fragment links: no missing target IDs were found.
 - Checked key cross-page anchors for the school pages, practice, volunteer intake, partnerships, Dream Connections, and the YAGI field sections.
@@ -56,7 +57,7 @@ The remaining live checks are:
 - Desktop and mobile visual behavior, including menu open/close, keyboard focus, and page-shortcut scrolling.
 - Production deployment and cache propagation. Repository commits alone do not prove that the live website has updated.
 
-The web retrieval check could not open several dynamic third-party destinations (including Patreon, Google Drive / Docs, and the embedded Google Calendar URL). The Typeform and Givebutter records and the connected public calendar ID were separately verified through their connected services. This still does not prove that every external link opens correctly in an ordinary browser or that each form can be submitted. The live-site crawl showed the new six-link header on the homepage and Academics page, but still returned an older header/footer on Calendar; production cache/deployment propagation is therefore not yet confirmed.
+The web retrieval check could not open several dynamic third-party destinations (including Patreon, Google Drive / Docs, and the embedded Google Calendar URL). The Typeform and Givebutter records and the connected public calendar ID were separately verified through their connected services. This still does not prove that every external link opens correctly in an ordinary browser or that each form can be submitted. The live-site crawl is mixed: the homepage root, Academics, Wellness, Ecology, Specialized Studies, and Creative Arts showed the six-link header, while Calendar and older YAGI routes still returned legacy navigation. Some repository routes (including Programs & Workshops, Volunteer, Field Book, Atlas, and Apprenticeship Placements) could not be opened by the web retrieval checker. The homepage root and `/index.html` also returned different content in the crawl, so internal Discover links now use `/` and `/index.html` redirects to `/`. Production cache/deployment propagation is therefore not yet confirmed; this mixed crawl is not proof that inaccessible routes are broken.
 
 ## Maintenance rule
 
