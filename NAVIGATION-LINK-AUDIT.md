@@ -69,3 +69,15 @@ When a public route is added, removed, or renamed:
 5. Test the deployed route and any form or external action in a real browser.
 
 A GitHub commit is not proof of production deployment.
+
+
+## Editorial navigation refinement — 13 December 2026
+
+- Refined the shared masthead with a warm paper background, deep-violet typography, restrained gold active/hover rules, and more deliberate desktop spacing.
+- Refined the mobile menu trigger and expanded panel while retaining the same six primary destinations.
+- Preserved keyboard focus indicators, Escape-to-close with focus return, outside-click dismissal, active-page indication, and reduced-motion preferences.
+- Kept the mobile menu hidden from assistive technology and keyboard interaction while closed; desktop navigation links remain available.
+- Aligned the JavaScript and CSS responsive breakpoint at 900px / 901px and refreshed the shared asset query versions on the core routes.
+- Source-level checks confirmed all six destination labels remain in the shared navigation script and that the responsive, focus-visible, reduced-motion, Escape, and resize-handling rules are present.
+
+This refinement is committed to the repository. It has not been visually verified across physical devices, and repository commits do not independently confirm production deployment or cache propagation.
