@@ -51,7 +51,7 @@
 
   const setOpen=(open,{returnFocus=false}={})=>{
     nav.classList.toggle("open",open);
-    nav.inert=!open;
+    nav.inert=window.matchMedia("(max-width: 900px)").matches&&!open;
     button.setAttribute("aria-expanded",String(open));
     button.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
     button.textContent=open?"Close":"Menu";
@@ -66,7 +66,7 @@
   document.addEventListener("click",event=>{
     if(!header.contains(event.target))setOpen(false);
   });
-  const desktop=window.matchMedia("(min-width: 1021px)");
+  const desktop=window.matchMedia("(min-width: 901px)");
   const handleBreakpoint=event=>{if(event.matches)setOpen(false);};
   desktop.addEventListener?.("change",handleBreakpoint);
 
