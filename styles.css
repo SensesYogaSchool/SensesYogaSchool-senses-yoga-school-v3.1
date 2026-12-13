@@ -1073,3 +1073,50 @@ html,body{max-width:100%;overflow-x:clip}
   .heroic-apprenticeship-copy h1{font-size:clamp(39px,11vw,58px)}
   .heroic-apprenticeship-copy .lead{font-size:23px}
 }
+
+
+/* Shared stewardship statement: softened community-practice photograph behind readable copy. */
+.institutional-stewardship.stewardship-photo-background{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:#24182a;
+  color:#fff4e4;
+}
+.institutional-stewardship.stewardship-photo-background::before{
+  content:"";
+  position:absolute;
+  z-index:-2;
+  inset:-18px;
+  background-image:url("assets/selected-12.jpg");
+  background-size:cover;
+  background-position:center 46%;
+  filter:blur(8px);
+  transform:scale(1.045);
+  opacity:.43;
+}
+.institutional-stewardship.stewardship-photo-background::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  background:linear-gradient(90deg,rgba(27,16,32,.92),rgba(34,20,39,.82) 55%,rgba(27,16,32,.9)),linear-gradient(0deg,rgba(20,13,25,.26),rgba(20,13,25,.26));
+  pointer-events:none;
+}
+.institutional-stewardship.stewardship-photo-background .wrap{
+  position:relative;
+  z-index:1;
+}
+.institutional-stewardship.stewardship-photo-background h2,
+.institutional-stewardship.stewardship-photo-background h3,
+.institutional-stewardship.stewardship-photo-background p,
+.institutional-stewardship.stewardship-photo-background li{
+  color:#fff4e4;
+}
+.institutional-stewardship.stewardship-photo-background .eyebrow,
+.institutional-stewardship.stewardship-photo-background h3{
+  color:#f3d17a;
+}
+@media(prefers-reduced-motion:reduce){
+  .institutional-stewardship.stewardship-photo-background::before{transform:none}
+}
