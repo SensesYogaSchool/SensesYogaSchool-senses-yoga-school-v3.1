@@ -92,8 +92,9 @@
 
   const footer=document.querySelector("footer");
   if(footer){
+    const footerContainer=footer.querySelector(".wrap")||footer;
     let footerNav=footer.querySelector('nav[aria-label="Footer navigation"], nav.site-footer-nav');
-    if(!footerNav){footerNav=document.createElement("nav");footerNav.className="site-footer-nav";footer.append(footerNav);}
+    if(!footerNav){footerNav=document.createElement("nav");footerContainer.append(footerNav);}
     footerNav.className="site-footer-nav";
     footerNav.setAttribute("aria-label","Footer navigation");
     footerNav.replaceChildren(...sections.map(item=>{
