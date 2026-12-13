@@ -6,7 +6,7 @@ Last updated: December 12, 2026
 The website is a living public record of Senses Yoga School: its education, community relationships, service, stewardship, and developing work. It should help visitors understand the school and find a genuine next step without overstating capacity or outcomes.
 
 ## Shared navigation
-Use the same six primary links on every public page: Discover (index.html), Academics (schools.html), Library (library.html), Campus (calendar.html), Impact (impact.html), Support (support.html). The shared site-navigation.js file is the header navigation source. Keep footer links consistent.
+Use the same six primary links on every public page: Discover (/ — canonical homepage), Academics (schools.html), Library (library.html), Campus (calendar.html), Impact (impact.html), Support (support.html). The shared site-navigation.js file is the header navigation source. Keep footer links consistent.
 
 ## Homepage and photography
 Use the founder-approved V3 photo manifest as the page assignment register. The homepage opens with the selected large community-practice photograph (`assets/selected-11.jpg`) above the community introduction; the Heroic Yogi follows with its original locally hosted artwork (`assets/heroic-yogi-spread.svg`). Do not substitute a Drive thumbnail for either asset. Each page should have one clear opening image and a small number of purposeful supporting images. Avoid repeating the same photograph in adjacent sections or using the same image as both a banner and a program-card thumbnail. Preserve Twisted Muse attribution where the source photograph carries it. Use locally hosted optimized assets and meaningful alt text.
@@ -32,7 +32,7 @@ Do not merge these categories into one undifferentiated list. Volunteer service 
 Describe them as connected disciplines within one school. State whether each program is active, a past pilot, developing, or proposed.
 
 ## Page responsibilities
-- Discover: explain the school and offer clear entry points.
+- Discover (/): explain the school and offer clear entry points.
 - Academics: explain the four Schools of Practice and formal learning pathways.
 - Library: organize study resources and source attribution.
 - Campus: show public events and Learning / Connection / Service pathways.
