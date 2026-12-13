@@ -30,3 +30,46 @@
 .school-page-standard.school-hero--wellness .school-hero-media{background:#201a22 url("https://i.ytimg.com/vi/Cb1bAesUFPc/hqdefault.jpg") center/cover no-repeat!important}
 .school-page-standard.school-hero--wellness iframe.wellness-banner-film{width:max(120%,calc(540px * 16 / 9))!important;height:max(540px,calc(120vw * 9 / 16))!important}
 @media(max-width:700px){.school-page-standard.school-hero--wellness iframe.wellness-banner-film{width:max(165vw,850px)!important;height:max(478px,calc(165vw * 9 / 16))!important}}
+
+
+/* Field mentorship: community garden photograph as a softened, legible backdrop. */
+#field-mentorship.field-mentorship-photo{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:#24182a;
+  color:#fff7e9;
+}
+#field-mentorship.field-mentorship-photo::before{
+  content:"";
+  position:absolute;
+  z-index:-2;
+  inset:-14px;
+  background-image:url("assets/TwistedMuse_Church_SensesYoga_AllPeoples'sGathering_School (6)_websize.jpg");
+  background-position:center 48%;
+  background-size:cover;
+  filter:blur(5px);
+  transform:scale(1.035);
+  opacity:.68;
+}
+#field-mentorship.field-mentorship-photo::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  background:linear-gradient(90deg,rgba(31,19,36,.88),rgba(31,19,36,.72) 55%,rgba(31,19,36,.84));
+  pointer-events:none;
+}
+#field-mentorship.field-mentorship-photo .wrap{position:relative;z-index:1}
+#field-mentorship.field-mentorship-photo .eyebrow{color:#f3d17a}
+#field-mentorship.field-mentorship-photo h2,
+#field-mentorship.field-mentorship-photo p{color:#fff7e9}
+#field-mentorship.field-mentorship-photo a:not(.button){color:#f3d17a}
+#field-mentorship.field-mentorship-photo .button{background:#fac700;color:#24182a;border-color:#fac700}
+@media(max-width:700px){
+  #field-mentorship.field-mentorship-photo::before{background-position:56% center;filter:blur(4px)}
+  #field-mentorship.field-mentorship-photo::after{background:rgba(31,19,36,.82)}
+}
+@media(prefers-reduced-motion:reduce){
+  #field-mentorship.field-mentorship-photo::before{transform:none}
+}
