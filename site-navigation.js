@@ -27,6 +27,7 @@
   brand.setAttribute("aria-label","Senses Yoga School home");
   let logo=brand.querySelector("img");
   if(!logo){logo=document.createElement("img");brand.append(logo);}
+  brand.querySelector(".brand-wordmark")?.remove();
   logo.src="/assets/senses-yoga-logo.png";
   logo.alt="Senses Yoga School";
   logo.decoding="async";
@@ -89,9 +90,17 @@
     }
   }
 
-  const footerNav=document.querySelector('footer nav[aria-label="Footer navigation"], footer nav');
-  if(footerNav){
-    footerNav.querySelectorAll('a[href$="schools.html"]').forEach(a=>a.textContent="Academics");
-    footerNav.querySelectorAll('a[href$="index.html"]').forEach(a=>a.textContent="Discover");
+  const footer=document.querySelector("footer");
+  if(footer){
+    let footerNav=footer.querySelector('nav[aria-label="Footer navigation"], nav.site-footer-nav');
+    if(!footerNav){footerNav=document.createElement("nav");footerNav.className="site-footer-nav";footer.append(footerNav);}
+    footerNav.className="site-footer-nav";
+    footerNav.setAttribute("aria-label","Footer navigation");
+    footerNav.replaceChildren(...sections.map(item=>{
+      const a=document.createElement("a");
+      a.href="/"+item.path;
+      a.textContent=item.label;
+      return a;
+    }));
   }
 })();
