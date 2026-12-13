@@ -7,7 +7,7 @@
   const current=(location.pathname.split("/").filter(Boolean).at(-1)||"index.html").toLowerCase();
   const sections=[
     {label:"Discover",path:"index.html",pages:["index.html","about.html"]},
-    {label:"Academics",path:"schools.html",pages:["schools.html","wellness.html","ecology.html","creative-arts.html","specialized-studies.html","lead.html","heroic-yogi-apprenticeship.html","apprenticeship-placements.html","catalog.html","learn.html","heroic-yogi-atlas.html"]},
+    {label:"Academics",path:"schools.html",pages:["schools.html","wellness.html","ecology.html","creative-arts.html","specialized-studies.html","lead.html","heroic-yogi-apprenticeship.html","apprenticeship-placements.html","catalog.html","learn.html","heroic-yogi-atlas.html","apprentice-login.html"]},
     {label:"Library",path:"library.html",pages:["library.html","resources.html","field-notes.html","atlas.html","living-media.html","svetta-living-grid.html","field-book.html"]},
     {label:"Campus",path:"calendar.html",pages:["calendar.html","practice.html","programs-workshops.html","clubs.html","volunteer.html","serve.html","join.html","yagi.html"]},
     {label:"Impact",path:"impact.html",pages:["impact.html","community-in-practice.html"]},
