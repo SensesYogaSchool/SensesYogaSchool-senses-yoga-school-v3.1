@@ -93,7 +93,7 @@
   const footer=document.querySelector("footer");
   if(footer){
     const footerContainer=footer.querySelector(".wrap")||footer;
-    let footerNav=footer.querySelector('nav[aria-label="Footer navigation"], nav.site-footer-nav');
+    let footerNav=footer.querySelector('nav[aria-label="Footer navigation"], footer nav');
     if(!footerNav){footerNav=document.createElement("nav");footerContainer.append(footerNav);}
     footerNav.className="site-footer-nav";
     footerNav.setAttribute("aria-label","Footer navigation");
