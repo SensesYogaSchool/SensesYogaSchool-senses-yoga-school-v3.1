@@ -6,7 +6,7 @@
 
   const current=(location.pathname.split("/").filter(Boolean).at(-1)||"index.html").toLowerCase();
   const sections=[
-    {label:"Discover",path:"index.html",pages:["index.html","about.html"]},
+    {label:"Discover",path:"",pages:["index.html","about.html"]},
     {label:"Academics",path:"schools.html",pages:["schools.html","wellness.html","ecology.html","creative-arts.html","specialized-studies.html","lead.html","heroic-yogi-apprenticeship.html","apprenticeship-placements.html","catalog.html","learn.html","heroic-yogi-atlas.html","apprentice-login.html"]},
     {label:"Library",path:"library.html",pages:["library.html","resources.html","field-notes.html","atlas.html","living-media.html","svetta-living-grid.html","field-book.html"]},
     {label:"Campus",path:"calendar.html",pages:["calendar.html","practice.html","programs-workshops.html","clubs.html","volunteer.html","serve.html","join.html","yagi.html"]},
@@ -23,7 +23,7 @@
 
   let brand=navbar.querySelector(".brand");
   if(!brand){brand=document.createElement("a");brand.className="brand";navbar.prepend(brand);}
-  brand.href="/index.html";
+  brand.href="/";
   brand.setAttribute("aria-label","Senses Yoga School home");
   let logo=brand.querySelector("img");
   if(!logo){logo=document.createElement("img");brand.append(logo);}
