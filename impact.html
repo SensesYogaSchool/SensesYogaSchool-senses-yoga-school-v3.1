@@ -24,8 +24,28 @@
 .impact-school-grid h3{font-size:1.2rem}
 .impact-school-grid p{font-size:1rem}
 .impact-school-grid a{font:500 11px/1.4 Cinzel,serif;text-transform:uppercase;letter-spacing:.06em;color:#320840}
-.community-evidence{background:#f4ecdc}
-.community-evidence blockquote{margin:1.5rem 0;padding:1rem 1.5rem;border-left:3px solid #b78312;background:#fffaf0}
+.community-evidence{position:relative;overflow:hidden;background:radial-gradient(ellipse at 12% 18%,rgba(183,131,18,.13),transparent 38%),linear-gradient(135deg,#f8f0df 0%,#efe4d1 100%);padding:clamp(3.5rem,7vw,6rem) 0}
+.community-evidence:before{content:"“";position:absolute;right:5%;top:-.2em;font:clamp(18rem,38vw,32rem)/1 Georgia,serif;color:rgba(50,8,64,.055);pointer-events:none}
+.community-voice-layout{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;margin-top:2rem}
+.community-voice-card{position:relative;padding:clamp(1.7rem,4vw,3.25rem);background:#320840;color:#fff;border-radius:4px 34px 4px 34px;box-shadow:0 24px 60px rgba(50,8,64,.18);transform:translateY(22px);opacity:0;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.2,1)}
+.community-evidence.is-visible .community-voice-card{transform:translateY(0);opacity:1}
+.community-voice-card:after{content:"";position:absolute;inset:10px;border:1px solid rgba(240,207,112,.35);border-radius:2px 27px 2px 27px;pointer-events:none}
+.community-voice-card .voice-mark{display:block;color:#f0cf70;font:5rem/.7 Georgia,serif;margin-bottom:1.5rem}
+.community-voice-card blockquote{margin:0;padding:0;border:0;background:transparent;font:clamp(1.35rem,2.7vw,2.2rem)/1.4 "Crimson Pro",Georgia,serif;color:#fff;position:relative;z-index:1}
+.community-voice-card .voice-credit{margin:1.5rem 0 0;color:#e8d59a;font:500 10px/1.5 Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;position:relative;z-index:1}
+.community-voice-stats{display:grid;gap:1rem}
+.community-voice-stat{padding:1.4rem 1.5rem;border-left:3px solid #b78312;background:rgba(255,250,240,.85);box-shadow:0 10px 28px rgba(50,8,64,.06);transform:translateX(18px);opacity:0;transition:opacity .7s ease,transform .7s ease}
+.community-evidence.is-visible .community-voice-stat{transform:translateX(0);opacity:1}
+.community-evidence.is-visible .community-voice-stat:nth-child(2){transition-delay:.16s}
+.community-voice-stat strong{display:block;color:#320840;font:600 clamp(2rem,4vw,3rem)/1.1 Cinzel,serif}
+.community-voice-stat span{display:block;margin-top:.35rem;color:#514458;font-size:.92rem}
+.community-voice-stat .voice-bar{height:5px;background:#e3d7c5;margin-top:1rem;overflow:hidden}
+.community-voice-stat .voice-bar i{display:block;width:0;height:100%;background:#b78312;transition:width 1.2s .35s ease}
+.community-evidence.is-visible .community-voice-stat .voice-bar i{width:92.86%}
+.community-voice-note{position:relative;margin-top:1.5rem;color:#5b5060;font-size:.85rem;max-width:850px}
+@media(max-width:760px){.community-voice-layout{grid-template-columns:1fr}.community-voice-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.community-voice-stats{grid-template-columns:1fr}.community-voice-card{border-radius:3px 24px 3px 24px}}
+@media(prefers-reduced-motion:reduce){.community-voice-card,.community-voice-stat,.community-voice-stat .voice-bar i{transition:none!important;transform:none!important;opacity:1!important}.community-voice-stat .voice-bar i{width:92.86%!important}}
 .in-kind-lead{padding:2.4rem 0;background:#320840;color:#fff}
 .in-kind-lead .eyebrow{color:#f0cf70}
 .in-kind-lead .in-kind-number{display:block;font:600 clamp(3rem,8vw,6.5rem)/.98 Cinzel,serif;letter-spacing:-.045em;color:#f4d36f;margin:.35rem 0 1rem}
@@ -107,7 +127,7 @@
 <p class="evidence-note">These are selected, period-specific measures—not a single annual impact score. The first-season in-kind contribution above is a working total from available Jibble monthly figures; the Year-End Institutional Review explains the reporting method and source limitations. Survey findings reflect immediate self-reported experience and do not establish clinical or long-term effects.</p>
 </div>
 </section>
-<section class="community-evidence"><div class="wrap"><div class="eyebrow">Documented Participant Experience · June 2026</div><h2>What the Operational Readiness &amp; Resilience pilot participants reported.</h2><p>In the June 5, 2026 pilot, 13 of 14 apparent individual survey respondents reported lower stress immediately after their session. Average self-reported stress changed from 7.21/10 before to 3.00/10 afterward.</p><blockquote><p>“Instructor made it relatable to Army, that&#39;s great.”</p><p>— Anonymous participant, June 2026</p></blockquote><p><small>Source: Senses Yoga School ORRT Participant Outcomes &amp; Survey Analysis. Preliminary immediate self-report data, not clinical evidence or proof of long-term effectiveness.</small></p></div></section>
+<section class="community-evidence" id="community-voices"><div class="wrap"><div class="eyebrow">Community Voices · June 2026</div><h2>Practice is measured in lived experience.</h2><p class="lead">A participant reflection and the immediate responses recorded during the Operational Readiness &amp; Resilience pilot.</p><div class="community-voice-layout"><div class="community-voice-card"><span class="voice-mark" aria-hidden="true">“</span><blockquote>Instructor made it relatable to Army, that's great.</blockquote><p class="voice-credit">Anonymous participant · June 2026</p></div><div class="community-voice-stats"><div class="community-voice-stat"><strong>13 of 14</strong><span>apparent individual respondents reported lower stress immediately after the session.</span><div class="voice-bar" aria-hidden="true"><i></i></div></div><div class="community-voice-stat"><strong>7.21 → 3.00</strong><span>Average self-reported stress before and after the session, on a 10-point scale.</span></div></div></div><p class="community-voice-note">Source: Senses Yoga School ORRT Participant Outcomes &amp; Survey Analysis. Preliminary immediate self-report data, not clinical evidence or proof of long-term effectiveness.</p></div></section>
 <section class="impact-schools" id="schools-of-practice"><div class="wrap"><div class="eyebrow">The Academic Framework · Four Schools of Practice</div><h2>Four ways to learn. One community campus.</h2><p class="lead">The Schools organize the curriculum and public work. Leadership, service, and restorative community engagement develop across all four rather than functioning as separate departments.</p><div class="impact-school-grid">
 <article><span>01 · Wellness</span><h3>School of Wellness</h3><p><strong>Yoga For Life</strong> and <strong>Heroic Breathwork</strong> bring accessible yoga, breath, meditation, and resilience education into community and partner settings.</p><a href="wellness.html">Explore Wellness →</a></article>
 <article><span>02 · Prakṛti</span><h3>School of Ecology</h3><p><strong>YAGI</strong>, garden stewardship, community Foodways, ecological literacy, and place-based field learning connect practice with care for the living world.</p><a href="ecology.html">Explore the School of Ecology →</a></article>
@@ -196,5 +216,5 @@
 <footer><div class="wrap living-dream-footer"><div><strong>Senses Yoga School</strong><p>Community is our campus.</p><p>Yoga · Ecology · Arts · Community Education<br>Milwaukee, Wisconsin</p></div><nav aria-label="Footer navigation"><a href="/">Discover</a> · <a href="/schools.html">Academics</a> · <a href="/library.html">Library</a> · <a href="/calendar.html">Campus</a> · <a href="/impact.html">Impact</a> · <a href="/support.html">Support</a></nav></div></footer>
 <script src="script.js?v=20261213-editorial-nav-v5">
 </script>
-<script defer src="site-navigation.js?v=20261213-editorial-nav-v5"></script></body>
+<script defer src="site-navigation.js?v=20261213-editorial-nav-v5"></script><script>(function(){const section=document.getElementById("community-voices");if(!section)return;if(!("IntersectionObserver" in window)){section.classList.add("is-visible");return;}const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){section.classList.add("is-visible");observer.unobserve(section);}});},{threshold:.18});observer.observe(section);})();</script></body>
 </html>
