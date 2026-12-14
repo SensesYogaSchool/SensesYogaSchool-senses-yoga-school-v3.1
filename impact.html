@@ -7,7 +7,29 @@
 <title>Stewardship &amp; Impact | Senses Yoga School</title>
 <link href="styles.css?v=20261028-health-fair-20260925-sun" rel="stylesheet"/><link rel="stylesheet" href="living-dream.css?v=20261101-gold-campus">
 <meta content="#320840" name="theme-color"/>
-<link rel="stylesheet" href="site-navigation.css?v=20261213-editorial-nav-v5"></head>
+<link rel="stylesheet" href="site-navigation.css?v=20261213-editorial-nav-v5"><script>
+(()=>{const notice=document.getElementById("impact-review-notice");if(!notice)return;const key="senses-impact-review-notice-dismissed";try{if(sessionStorage.getItem(key)==="1"){notice.hidden=true;return;}}catch(e){}const button=notice.querySelector(".impact-notice-dismiss");button?.addEventListener("click",()=>{notice.hidden=true;try{sessionStorage.setItem(key,"1");}catch(e){}});})();
+</script>
+<style>
+.impact-review-notice{background:#fff5d7;border-block:1px solid #e5c85b;padding:1.1rem 0}
+.impact-review-notice-inner{display:flex;align-items:center;gap:1.25rem}
+.impact-review-notice .eyebrow{margin:0 0 .35rem;color:#72530b}
+.impact-review-notice p{margin:0;max-width:760px}
+.impact-review-notice .button{white-space:nowrap}
+.impact-notice-dismiss{margin-left:auto;border:0;background:transparent;color:#320840;font-size:1.8rem;line-height:1;cursor:pointer;padding:.35rem .6rem}
+.impact-schools{background:#f5eddf}
+.impact-school-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.impact-school-grid article{padding:1.35rem;background:#fffaf0;border:1px solid #dfd0b7;border-top:3px solid #b78312}
+.impact-school-grid article>span{font:500 10px/1.4 Cinzel,serif;letter-spacing:.12em;text-transform:uppercase;color:#80611c}
+.impact-school-grid h3{font-size:1.2rem}
+.impact-school-grid p{font-size:1rem}
+.impact-school-grid a{font:500 11px/1.4 Cinzel,serif;text-transform:uppercase;letter-spacing:.06em;color:#320840}
+.community-evidence{background:#f4ecdc}
+.community-evidence blockquote{margin:1.5rem 0;padding:1rem 1.5rem;border-left:3px solid #b78312;background:#fffaf0}
+@media(max-width:900px){.impact-school-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-review-notice-inner{align-items:flex-start;flex-wrap:wrap}.impact-notice-dismiss{margin-left:0}}
+@media(max-width:560px){.impact-school-grid{grid-template-columns:1fr}.impact-review-notice-inner{display:grid;grid-template-columns:1fr auto}.impact-review-notice .button{grid-column:1/-1;justify-self:start}}
+</style>
+</head>
 <body>
 <header>
 <div class="wrap navbar">
@@ -23,13 +45,14 @@
 </div>
 </header>
 <main>
-<div class="wrap crumb">Home / Stewardship &amp; Impact</div><section class="community-evidence"><div class="wrap"><div class="eyebrow">Documented Participant Experience · June 2026</div><h2>What the ORRT pilot participants reported.</h2><p>In the June 5 Operational Readiness &amp; Resilience Training pilot, 13 of 14 apparent individual survey respondents reported lower stress immediately after their session. Average self-reported stress changed from 7.21/10 before to 3.00/10 afterward.</p><blockquote><p>“Instructor made it relatable to Army, that&#39;s great.”</p><p>— Anonymous ORRT participant, June 2026</p></blockquote><p><small>Source: Senses Yoga School ORRT Participant Outcomes &amp; Survey Analysis. Preliminary immediate self-report data, not clinical evidence or proof of long-term effectiveness.</small></p></div></section>
+<div class="wrap crumb">Home / Stewardship &amp; Impact</div>
+<aside class="impact-review-notice" role="region" aria-label="2026 year-end review announcement" id="impact-review-notice"><div class="wrap impact-review-notice-inner"><div><span class="eyebrow">New · Institutional Review</span><p><strong>The 2026 Year-End Institutional Review is available.</strong> Read the School’s first-year review of documented work, reporting limits, and 2027 priorities.</p></div><a class="button" href="https://docs.google.com/document/d/1yRBv509_DNA-D1miB0VfQHvqV4YA4tkMK-TM6-ZMB58/edit?usp=sharing" target="_blank" rel="noopener">Read the Review →</a><button class="impact-notice-dismiss" type="button" aria-label="Dismiss review announcement">×</button></div></aside>
 <section class="impact-hero">
 <div class="wrap impact-hero-grid">
 <div>
 <div class="eyebrow">Stewardship &amp; Impact</div>
 <h1>Care becomes visible through relationship.</h1>
-<p class="lead">Senses Yoga School is cultivating a community-rooted wellness ecosystem through Yoga for Life, contemplative arts, leadership development, stewardship activation, and restorative public engagement.</p>
+<p class="lead">Senses Yoga School is building a community-rooted learning ecosystem in Milwaukee through four connected Schools of Practice: Wellness, Ecology, Specialized Studies, and Nāṭyaśāstra &amp; Creative Arts. Community is our campus.</p>
 <div class="hero-actions">
 <a class="button" href="calendar.html">Join a Public Offering</a>
 <a class="text-link" href="field-notes.html">Read the Living Archive →</a>
@@ -37,8 +60,8 @@
 </div>
 <figure class="impact-collage">
 <img class="impact-main" src="assets/yagi-food-not-bombs.webp" alt="Community volunteers sharing food and working together during a Food Not Bombs day" width="1280" height="1055" fetchpriority="high"/>
-<img class="impact-inset" src="assets/yagi-early-beds.webp" alt="Early garden beds at the YAGI site" width="1280" height="1002"/>
-<figcaption>Community care and ecological stewardship are practiced together.</figcaption>
+<img class="impact-inset" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/MKE_Skyline.jpg" alt="Milwaukee skyline viewed from Lakeshore State Park" width="1711" height="1215"/>
+<figcaption>Milwaukee is our shared campus. Skyline photograph by Chap4Sam, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:MKE_Skyline.jpg" target="_blank" rel="noopener">Image source</a>.</figcaption>
 </figure>
 </div>
 </section>
@@ -62,88 +85,27 @@
 <div class="eyebrow">2026 Impact at a Glance</div>
 <h2>Documented work, reported conservatively.</h2>
 </div>
-<p>January 1–September 30, 2026 · Updated from documented September work logs</p>
+<p>Historical public snapshot · January–September 2026 · Not a reconciled annual total</p>
 </div>
 <div class="metric-grid">
-<article class="metric-primary">
-<strong>1,220<span>h</span> 42<span>m</span>
-</strong>
-<h3>Documented in-kind community &amp; school development</h3>
-<p>A documented floor across instruction, foodways, outreach, learning, leadership, administration, creative development, and the systems that hold the work.</p>
-</article>
-<article>
-<strong>249<span>h</span> 41<span>m</span>
-</strong>
-<h3>Ecological stewardship &amp; garden operations</h3>
-<p>Documented January–September hands-on capacity supporting YAGI, garden operations, ecological field work, and direct stewardship of living sites.</p>
-</article>
-<article>
-<strong>20+</strong>
-<h3>Delivered Q2 activities</h3>
-<p>A conservative floor of instructional and program activities.</p>
-</article>
-<article>
-<strong>75+</strong>
-<h3>Q2 participant engagements</h3>
-<p>A conservative engagement floor, not an exhaustive unique-person count.</p>
-</article>
-<article>
-<strong>61%</strong>
-<h3>Average immediate stress reduction</h3>
-<p>Across 13 valid Yoga for Life pre/post check-ins collected April 30–May 28.</p>
-</article>
-<article>
-<strong>13/13</strong>
-<h3>Would attend again</h3>
-<p>Every respondent in that measured Yoga for Life outcome sample.</p>
-</article>
+<article class="metric-primary"><strong>10</strong><h3>Months in the first documentation period</h3><p>January–October 2026. The first formal year of organizational time documentation, with source differences and limitations explained in the Year-End Institutional Review.</p></article>
+<article><strong>43</strong><h3>Community members served</h3><p>Reported attendance served through the September 19, 2026 Neighborhood House community health fair and Foodways gathering.</p></article>
+<article><strong>20+</strong><h3>Delivered Q2 activities</h3><p>A conservative floor of instructional and program activities documented for April–June 2026.</p></article>
+<article><strong>75+</strong><h3>Q2 participant engagements</h3><p>A conservative engagement floor, not an exhaustive unique-person count.</p></article>
+<article><strong>61%</strong><h3>Average immediate stress reduction</h3><p>Across 13 valid Yoga For Life pre/post check-ins collected April 30–May 28, 2026. This is immediate self-report, not a clinical measure.</p></article>
+<article><strong>13/13</strong><h3>Would attend again</h3><p>Every respondent in that measured Yoga For Life outcome sample indicated they would attend again.</p></article>
 </div>
-<p class="evidence-note">September adds 93h 10m of documented in-kind community and school development and 24h 30m of ecological stewardship. These categories are tracked separately to avoid double counting. Q2 activity and engagement counts remain conservative, and the Yoga for Life sample reflects immediate self-reported outcomes—not clinical or long-term therapeutic effects.</p>
+<p class="evidence-note">These are selected, period-specific measures—not a single annual impact score. The first-year time records cover January–October but are not combined into one annual labor total because monthly source records differ. The Year-End Institutional Review explains the reporting method and limitations. Survey findings reflect immediate self-reported experience and do not establish clinical or long-term effects.</p>
 </div>
 </section>
-<section>
-<div class="wrap">
-<div class="two">
-<div>
-<div class="eyebrow">Most Recently Published Framework</div>
-<h2>A living ecosystem, not a single program.</h2>
-</div>
-<div>
-<p class="lead">The prior Senses site described impact through five connected areas. This page carries that most recently published framework forward while current participation and stewardship totals are being consolidated.</p>
-<p class="reporting-note">
-<strong>Reporting note:</strong> these are the latest publicly listed areas of work from the previous website. No undated figures have been presented as current totals.</p>
-</div>
-</div>
-<div class="impact-pathways">
-<article>
-<span>01</span>
-<h3>Accessible Wellness</h3>
-<p>Yoga, breathwork, meditation, sound, and reflective practice offered in community settings and shaped to welcome varied bodies, backgrounds, and experience levels.</p>
-</article>
-<article>
-<span>02</span>
-<h3>Contemplative Arts</h3>
-<p>Creative, sensory, and reflective practices that strengthen imagination, awareness, expression, and connection.</p>
-</article>
-<article>
-<span>03</span>
-<h3>Leadership Development</h3>
-<p>Volunteer and apprenticeship pathways through which participants grow from learning and assisting into stewardship, coordination, and responsible leadership.</p>
-</article>
-<article>
-<span>04</span>
-<h3>Stewardship Activation</h3>
-<p>Hands-on care for gardens and public spaces, joining ecological learning with embodied practice, foodways, and community responsibility.</p>
-</article>
-<article>
-<span>05</span>
-<h3>Restorative Engagement</h3>
-<p>Long-term collaboration with neighborhoods, public spaces, cultural institutions, schools, workplaces, and community organizations.</p>
-</article>
-</div>
-</div>
-</section>
-<section class="health-fair-impact"><div class="wrap"><figure class="health-fair-impact-banner"><iframe src="https://drive.google.com/file/d/10NDydrZECxr01ExCrpvfkDKK8hn2ZhQ4/preview" title="Original September 19, 2026 Free Public Health Fair banner — Senses Yoga School, Neighborhood House and Saturday Clinic" loading="lazy" allow="fullscreen" allowfullscreen></iframe><figcaption>Original event banner · September 19, 2026 · Garden Park · <a href="https://drive.google.com/file/d/10NDydrZECxr01ExCrpvfkDKK8hn2ZhQ4/view" target="_blank" rel="noopener">View full-size banner</a></figcaption></figure></div></section><section><div class="wrap two"><div><div class="eyebrow">September 2026 · Community Foodways</div><h2>43 people fed. One community table.</h2></div><div><p class="lead">At the community health fair hosted by Neighborhood House of Milwaukee, Senses Yoga School Foodways contributors prepared and shared food with 43 people. Food was donated by Gathering Table and community Foodways donors. The Medical College of Wisconsin Saturday Clinic participated as a fellow exhibitor.</p><p>The School of Ecology now preserves the event story and ingredient guides for Vegetable Benachin and Pasta with Lentil Ragout.</p><a class="button ghost" href="ecology.html">Visit the Ecology &amp; Recipe Archive</a></div></div></section><section class="dark">
+<section class="community-evidence"><div class="wrap"><div class="eyebrow">Documented Participant Experience · June 2026</div><h2>What the Operational Readiness &amp; Resilience pilot participants reported.</h2><p>In the June 5, 2026 pilot, 13 of 14 apparent individual survey respondents reported lower stress immediately after their session. Average self-reported stress changed from 7.21/10 before to 3.00/10 afterward.</p><blockquote><p>“Instructor made it relatable to Army, that&#39;s great.”</p><p>— Anonymous participant, June 2026</p></blockquote><p><small>Source: Senses Yoga School ORRT Participant Outcomes &amp; Survey Analysis. Preliminary immediate self-report data, not clinical evidence or proof of long-term effectiveness.</small></p></div></section>
+<section class="impact-schools" id="schools-of-practice"><div class="wrap"><div class="eyebrow">The Academic Framework · Four Schools of Practice</div><h2>Four ways to learn. One community campus.</h2><p class="lead">The Schools organize the curriculum and public work. Leadership, service, and restorative community engagement develop across all four rather than functioning as separate departments.</p><div class="impact-school-grid">
+<article><span>01 · Wellness</span><h3>School of Wellness</h3><p><strong>Yoga For Life</strong> and <strong>Heroic Breathwork</strong> bring accessible yoga, breath, meditation, and resilience education into community and partner settings.</p><a href="wellness.html">Explore Wellness →</a></article>
+<article><span>02 · Prakṛti</span><h3>School of Ecology</h3><p><strong>YAGI</strong>, garden stewardship, community Foodways, ecological literacy, and place-based field learning connect practice with care for the living world.</p><a href="ecology.html">Explore the School of Ecology →</a></article>
+<article><span>03 · Nāṭyaśāstra</span><h3>Creative Arts</h3><p><strong>MOGA</strong>, <strong>Nāda</strong>, visual storytelling, sound, performance, and collaborative creative practice develop expression and shared cultural learning.</p><a href="creative-arts.html">Explore Creative Arts →</a></article>
+<article><span>04 · Inquiry</span><h3>School of Specialized Studies</h3><p><strong>Dream Master</strong>, <strong>Dream Connections</strong>, Yoga Foundations for Dream Healing, and Conscious Story Development support contemplative study and independent inquiry.</p><a href="specialized-studies.html">Explore Specialized Studies →</a></article>
+</div><p class="evidence-note">The schools are educational pathways within one evolving organization, supported by the founder, apprentices, volunteers, collaborating educators, and host partners. Program availability and placement are confirmed through current school communications.</p></div></section>
+<section class="health-fair-impact"><div class="wrap"><figure class="health-fair-impact-banner"><iframe src="https://drive.google.com/file/d/10NDydrZECxr01ExCrpvfkDKK8hn2ZhQ4/preview" title="Original September 19, 2026 Free Public Health Fair banner — Senses Yoga School, Neighborhood House and Saturday Clinic" loading="lazy" allow="fullscreen" allowfullscreen></iframe><figcaption>Original event banner · September 19, 2026 · Garden Park · <a href="https://drive.google.com/file/d/10NDydrZECxr01ExCrpvfkDKK8hn2ZhQ4/view" target="_blank" rel="noopener">View full-size banner</a></figcaption></figure></div></section><section><div class="wrap two"><div><div class="eyebrow">September 2026 · Community Foodways</div><h2>43 community members served. One shared table.</h2></div><div><p class="lead">At the community health fair hosted by Neighborhood House of Milwaukee, Senses Yoga School Foodways contributors prepared and shared food with 43 community members. Food was donated by Gathering Table and community Foodways donors. The Medical College of Wisconsin Saturday Clinic participated as a fellow exhibitor.</p><p>The School of Ecology now preserves the event story and ingredient guides for Vegetable Benachin and Pasta with Lentil Ragout.</p><a class="button ghost" href="ecology.html">Visit the Ecology &amp; Recipe Archive</a></div></div></section><section class="dark">
 <div class="wrap two">
 <div>
 <div class="eyebrow">How the Work Moves</div>
@@ -160,12 +122,12 @@
 <div class="eyebrow">Visible Development</div>
 <h2>A site grows through many hands.</h2>
 </div>
-<p class="lead">The archive follows the work from early garden construction and community gathering toward a sustained outdoor learning site. Progress is held through photographs, field observations, and the voices of guides, volunteers, and site leaders.</p>
+<p class="lead">This section now highlights community practice and public-facing work. The Garden Park restoration story and early site photographs belong with the School of Ecology, where the field context can be explained in full.</p>
 </div>
 <div class="impact-gallery">
 <figure>
-<img src="assets/yagi-early-swings.webp" alt="An early view of the YAGI site and its swings" width="1280" height="1449" loading="lazy" decoding="async"/>
-<figcaption>Early site · making room for gathering</figcaption>
+<img src="assets/yagi-volunteer-workday.webp" alt="YAGI volunteers preparing and tending garden beds" width="1800" height="1350" loading="lazy" decoding="async"/>
+<figcaption>Garden stewardship · learning through care</figcaption>
 </figure>
 <figure>
 <img src="assets/yagi-volunteer-workday.webp" alt="YAGI volunteers working together to prepare community garden beds" width="1800" height="1350" loading="lazy" decoding="async"/>
