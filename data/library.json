@@ -1,26 +1,477 @@
 {
   "schemaVersion": 1,
-  "reviewed": "2026-10-20",
+  "reviewed": "2026-12-22",
   "records": [
     {
-      "id": "yoga-sutras",
-      "title": "Yoga Sūtras of Patañjali",
+      "id": "hatha-muktibodhananda",
+      "title": "Haṭha Yoga Pradīpikā · Swami Muktibodhananda",
+      "sanskrit": "हठयोगप्रदीपिका",
+      "collection": "Haṭha Yoga & Prāṇāyāma",
+      "summary": "Svātmārāma’s classical manual with the school-selected translation and commentary by Swami Muktibodhananda under Swami Satyananda Saraswati.",
+      "tags": [
+        "breath",
+        "practice",
+        "discipline",
+        "Muktibodhananda",
+        "Brahma’s selections",
+        "official edition"
+      ],
+      "edition": "Hatha Yoga Pradipika: Light on Hatha Yoga. Swami Muktibodhananda, translation and commentary. Third edition (1998), Yoga Publications Trust reprint series. ISBN 9788185787381.",
+      "question": "How do preparation and repetition shape practice?",
+      "image": "assets/hatha-pradipika-manuscript.webp",
+      "status": "Brahma’s selection · library or print",
+      "url": "https://search.worldcat.org/search?q=bn%3A9788185787381",
+      "linkLabel": "Find selected edition in libraries",
+      "rights": "Copyrighted modern commentary; no free unrestricted authorized full-text copy of this edition is verified. Check libraries or the publisher. Pancham Sinh’s historical translation remains a distinct freely readable companion.",
+      "curriculum": "Selected foundational text for Semester I Weeks 1–5 and later return. Confirm chapter, verse and commentary references in this edition; advanced practices require appropriate teaching guidance.",
+      "provenance": "Selected edition identified from Founder-supplied reference archive; access and print pathways reviewed December 22, 2026.",
+      "imageAlt": "Haṭha Yoga Pradīpikā manuscript, Schøyen Collection; nineteenth-century copy.",
+      "imageCaption": "Haṭha Yoga Pradīpikā manuscript, Schøyen Collection; nineteenth-century copy.",
+      "imageCredit": "Ms Sarah Welch · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:19th_century_manuscript_copy,_15th_century_Hatha_yoga_pradipika,_Schoyen_Collection_Norway.jpg",
+      "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Displayed without cropping; existing school working images retain their prior credits.",
+      "links": [
+        {
+          "label": "Find selected edition in libraries",
+          "url": "https://search.worldcat.org/search?q=bn%3A9788185787381",
+          "type": "Library search",
+          "featured": true
+        },
+        {
+          "label": "Order selected print edition",
+          "url": "https://www.gangesindia.com/products/hatha-yoga-pradipika",
+          "type": "Bookseller",
+          "featured": true
+        },
+        {
+          "label": "Read free · Pancham Sinh companion",
+          "url": "https://sacred-texts.com/hin/hyp/index.htm",
+          "type": "Public-domain alternative",
+          "featured": true
+        },
+        {
+          "label": "Yoga Publications Trust catalogue",
+          "url": "https://www.biharyoga.net/commentaries.php",
+          "type": "Publisher"
+        },
+        {
+          "label": "Official orders and distributors",
+          "url": "https://www.biharyoga.net/ypt-orders-%26-distributors.php",
+          "type": "Publisher distribution"
+        },
+        {
+          "label": "Open Library edition record",
+          "url": "https://openlibrary.org/works/OL9090509W/Hatha_Yoga_Pradipika",
+          "type": "Library record"
+        }
+      ],
+      "access": "copyrighted",
+      "catalogText": true,
+      "readingRole": "selected",
+      "brahmaSelected": true
+    },
+    {
+      "id": "light-on-pranayama",
+      "title": "Light on Prāṇāyāma · B. K. S. Iyengar",
+      "sanskrit": "प्राणायाम दीपिका",
+      "collection": "Modern Practice Literature",
+      "summary": "Iyengar’s detailed study of prāṇāyāma, preparation and Śavāsana. The assigned 1983 Unwin reprint is distinguished from later printings.",
+      "tags": [
+        "breath",
+        "pranayama",
+        "practice",
+        "modern yoga",
+        "Brahma’s selections",
+        "official edition"
+      ],
+      "edition": "B.K.S. Iyengar, Light on Prāṇāyāma: Prāṇāyāma Dīpikā. Unwin Paperbacks, 1983 reprint of the 1981 George Allen & Unwin first edition. ISBN 0-04-149060-6.",
+      "question": "How do precision, preparation, and observation shape a responsible breath practice?",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brahmin_practising_Recaka_in_Pranayama.jpg?width=900",
+      "status": "Brahma’s selection · borrow or buy",
+      "url": "https://openlibrary.org/books/OL58926183M/Light_on_Pranayama",
+      "linkLabel": "Check free borrowing",
+      "rights": "Copyrighted modern work. The lending record is a different printing; availability and account requirements may vary. No free unrestricted authorized copy of the selected printing has been verified.",
+      "curriculum": "Use the selected edition’s chapter references; Week 12 names Chapter 30 on Śavāsana. Check pagination across reprints; advanced techniques require appropriate teaching guidance.",
+      "provenance": "School reference copy verified October 20, 2026; lending, publisher and exact-edition used-book pathways reviewed December 22, 2026.",
+      "imageAlt": "Historical 1851 lithograph showing pūraka, kumbhaka and recaka breathing practices; contextual art, not a B.K.S. Iyengar book cover.",
+      "imageCaption": "Historical illustration of pūraka, kumbhaka and recaka from Sophie Charlotte Belnos's The Sundhya (1851); not a Light on Prāṇāyāma edition cover.",
+      "imageCredit": "Sophie Charlotte Belnos · Day & Son lithograph · 1851 · public domain",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brahmin_practising_Recaka_in_Pranayama.jpg",
+      "imageLicense": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "imageChanges": "Replaced unrelated Haṭha Yoga manuscript with a historical breathing-practice illustration; explicitly not the modern copyrighted cover.",
+      "links": [
+        {
+          "label": "Check free borrowing (different printing)",
+          "url": "https://openlibrary.org/books/OL58926183M/Light_on_Pranayama",
+          "type": "Library lending",
+          "featured": true
+        },
+        {
+          "label": "Find the selected 1983 edition (used)",
+          "url": "https://www.abebooks.com/9780041490602/Light-Pranayama-Dipika-B.K.S-Iyengar-0041490606/plp",
+          "type": "Exact edition · used",
+          "featured": true
+        },
+        {
+          "label": "Order current authorized print edition",
+          "url": "https://harpercollins.co.uk/products/light-on-pranayama-the-definitive-guide-to-the-art-of-breathing-bks-iyengar",
+          "type": "Publisher",
+          "featured": true
+        }
+      ],
+      "access": "copyrighted",
+      "catalogText": true,
+      "brahmaSelected": true,
+      "readingRole": "selected"
+    },
+    {
+      "id": "yoga-sutras-satchidananda",
+      "title": "Yoga Sūtras · Swami Satchidananda",
       "sanskrit": "योगसूत्र",
       "collection": "Classical Yoga",
-      "summary": "A concise philosophical source for examining attention, practice, discipline, and the movement of mind. Return to individual sūtras with the guidance of your assigned translation.",
+      "summary": "School-selected English translation and commentary on Patañjali’s Yoga Sūtras: attention, ethics, meditation and disciplined practice.",
       "tags": [
         "attention",
         "practice",
-        "discernment"
+        "discernment",
+        "Satchidananda",
+        "Brahma’s selections",
+        "official edition"
+      ],
+      "edition": "The Yoga Sutras of Patanjali: Commentary on the Raja Yoga Sutras by Sri Swami Satchidananda. Integral Yoga Publications, revised edition, 2012. ISBN 9781938477072.",
+      "question": "What changes when I observe before responding?",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Patanjali_Yoga_Sutras_manuscript.jpg",
+      "status": "Brahma’s selection · library or print",
+      "url": "https://search.worldcat.org/search?q=bn%3A9781938477072",
+      "linkLabel": "Find selected edition in libraries",
+      "rights": "Copyrighted translation and commentary. Library holdings vary; a free unrestricted authorized digital copy of the selected edition has not been verified. Woods is a distinct free historical companion.",
+      "curriculum": "Selected reference for Semester I Week 9. Use the assigned sūtra and commentary rather than pagination of other translations.",
+      "provenance": "Selected edition identified from Founder-supplied reference archive; access and print pathways reviewed December 22, 2026.",
+      "imageAlt": "Yoga Sūtras manuscript, National Library of India; historical study image, not the assigned edition cover.",
+      "imageCaption": "Yoga Sūtras manuscript, National Library of India; historical study image, not the assigned edition cover.",
+      "imageCredit": "Wikimedia Commons · public domain",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Patanjali_Yoga_Sutras_manuscript.jpg",
+      "imageLicense": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "imageChanges": "Displayed without cropping; existing school working images retain their prior credits.",
+      "links": [
+        {
+          "label": "Find selected edition in libraries",
+          "url": "https://search.worldcat.org/search?q=bn%3A9781938477072",
+          "type": "Library search",
+          "featured": true
+        },
+        {
+          "label": "Order the selected 2012 edition",
+          "url": "https://shop.btpubservices.com/Title/9781938477072",
+          "type": "Publisher distributor",
+          "featured": true
+        },
+        {
+          "label": "Read free · Woods companion",
+          "url": "https://archive.org/details/yogasystemofpata00wooduoft",
+          "type": "Public-domain alternative",
+          "featured": true
+        }
+      ],
+      "access": "copyrighted",
+      "catalogText": true,
+      "readingRole": "selected",
+      "brahmaSelected": true
+    },
+    {
+      "id": "ramayana-shastri",
+      "title": "Rāmāyaṇa of Vālmīki · Hari Prasad Shastri",
+      "sanskrit": "रामायण",
+      "collection": "Epic Study",
+      "summary": "Complete English narrative translation in three volumes, selected for epic and Hanumān inquiry. Not the condensed Dutt retelling.",
+      "tags": [
+        "dharma",
+        "discernment",
+        "relationship",
+        "Hanumān",
+        "epic",
+        "Shastri",
+        "Brahma’s selections",
+        "official edition"
+      ],
+      "edition": "Vālmīki, The Ramayana of Valmiki, translated by Hari Prasad Shastri. Shanti Sadan: Volume I (1952), Volume II (1957), Volume III (1959).",
+      "question": "What information, pressures, and responsibilities shape a choice?",
+      "image": "assets/senses-sun.png",
+      "status": "Brahma’s selection · library or print",
+      "url": "https://openlibrary.org/works/OL8651428W/The_Ramayana_of_Valmiki",
+      "linkLabel": "Find or borrow Shastri volumes",
+      "rights": "Check library holdings and authorized lending of the selected Shastri editions. An unrestricted authorized free copy of all three selected printings has not been verified; the Dutt abridgment is a free companion, not a full-text substitute.",
+      "curriculum": "Full narrative source for Semester I Weeks 10–13. Volume I includes Ayodhyā Kāṇḍa; Volume II includes Araṇya Kāṇḍa. Keep volumes and locators separate from Goldman’s.",
+      "provenance": "Selected edition identified from Founder-supplied reference archive; access and print pathways reviewed December 22, 2026.",
+      "imageAlt": "Senses Yoga School sun mark used as a neutral study image; not the book cover.",
+      "imageCaption": "Senses Yoga School sun mark; neutral study image, not the edition cover.",
+      "imageCredit": "Senses Yoga School",
+      "imageSource": "https://www.sensesyoga.org/",
+      "imageLicense": null,
+      "imageChanges": "Displayed as a neutral school mark.",
+      "links": [
+        {
+          "label": "Find or borrow Shastri volumes",
+          "url": "https://openlibrary.org/works/OL8651428W/The_Ramayana_of_Valmiki",
+          "type": "Library editions",
+          "featured": true
+        },
+        {
+          "label": "Find three-volume Shastri set (used)",
+          "url": "https://www.abebooks.com/book-search/kw/hari-prasad-shastri-the-ramayana-of-valmiki/",
+          "type": "Secondhand books",
+          "featured": true
+        },
+        {
+          "label": "Read free · Dutt companion",
+          "url": "https://oll.libertyfund.org/titles/dutt-the-ramayana-and-the-mahabharata",
+          "type": "Public-domain alternative",
+          "featured": true
+        },
+        {
+          "label": "Find library holdings",
+          "url": "https://search.worldcat.org/title/The-Ramayana-of-Valmiki/oclc/1467917245",
+          "type": "Library catalogue"
+        }
+      ],
+      "access": "copyrighted",
+      "catalogText": true,
+      "readingRole": "selected",
+      "brahmaSelected": true
+    },
+    {
+      "id": "ramayana-goldman",
+      "title": "Rāmāyaṇa of Vālmīki · Robert P. Goldman, Vol. I",
+      "sanskrit": "रामायण",
+      "collection": "Epic Study",
+      "summary": "Scholarly translation and introduction to Bālakāṇḍa. The introduction supports historical and literary context; this volume is not the entire epic.",
+      "tags": [
+        "dharma",
+        "epic",
+        "discernment",
+        "Goldman",
+        "literary context",
+        "Brahma’s selections",
+        "official edition"
+      ],
+      "edition": "The Rāmāyaṇa of Vālmīki: An Epic of Ancient India, Volume I: Bālakāṇḍa, introduction and translation by Robert P. Goldman. Princeton University Press, 1984; 1990 paperback, ISBN 9780691014852.",
+      "question": "What information, pressures, and responsibilities shape a choice?",
+      "image": "assets/senses-sun.png",
+      "status": "Brahma’s selection · scholarly edition",
+      "url": "https://search.worldcat.org/search?q=bn%3A9780691014852",
+      "linkLabel": "Find selected volume in libraries",
+      "rights": "Copyrighted modern scholarly translation and introduction. Check library holdings; no free unrestricted authorized copy of the complete selected volume has been verified. The publisher offers the corresponding paperback.",
+      "curriculum": "Scholarly comparison for Semester I Weeks 10–13. The Week 12 reference sheet uses Goldman's overview separately from Shastri’s narrative.",
+      "provenance": "Selected edition identified from Founder-supplied reference archive; access and print pathways reviewed December 22, 2026.",
+      "imageAlt": "Senses Yoga School sun mark used as a neutral study image; not the book cover.",
+      "imageCaption": "Senses Yoga School sun mark; neutral study image, not the edition cover.",
+      "imageCredit": "Senses Yoga School",
+      "imageSource": "https://www.sensesyoga.org/",
+      "imageLicense": null,
+      "imageChanges": "Displayed as a neutral school mark.",
+      "links": [
+        {
+          "label": "Find selected volume in libraries",
+          "url": "https://search.worldcat.org/search?q=bn%3A9780691014852",
+          "type": "Library search",
+          "featured": true
+        },
+        {
+          "label": "Order selected Volume I · Princeton",
+          "url": "https://press.princeton.edu/books/paperback/9780691014852/the-ramayana-of-valmiki-an-epic-of-ancient-india-volume-i",
+          "type": "Publisher",
+          "featured": true
+        },
+        {
+          "label": "Read free · Dutt companion (not Goldman)",
+          "url": "https://oll.libertyfund.org/titles/dutt-the-ramayana-and-the-mahabharata",
+          "type": "Public-domain alternative"
+        },
+        {
+          "label": "Open Library edition record",
+          "url": "https://openlibrary.org/books/OL7756334M/The_Ramayana_of_Valmiki_An_Epic_of_Ancient_India_Volume_1",
+          "type": "Library record"
+        }
+      ],
+      "access": "copyrighted",
+      "catalogText": true,
+      "readingRole": "selected",
+      "brahmaSelected": true
+    },
+    {
+      "id": "mandukya-krishnananda",
+      "title": "Māṇḍūkya Upaniṣad · Swami Krishnananda",
+      "sanskrit": "माण्डूक्योपनिषद्",
+      "collection": "Upaniṣadic Study",
+      "summary": "Lecture-based exposition of the Māṇḍūkya Upaniṣad examining Oṃ, waking, dreaming, deep sleep and consciousness. Read free through the author’s official site.",
+      "tags": [
+        "consciousness",
+        "dream",
+        "meditation",
+        "Om",
+        "Krishnananda",
+        "Brahma’s selections",
+        "official edition"
+      ],
+      "edition": "Swami Krishnananda, The Mandukya Upanishad, The Divine Life Society; publisher’s preface dated 1996.",
+      "question": "How does this source describe consciousness, and what can I personally observe?",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandukya_Upanisad_verses_1-3%2C_Atharvaveda%2C_Sanskrit%2C_Devanagari.jpg?width=900",
+      "status": "Brahma’s selection · free full text",
+      "url": "https://www.swami-krishnananda.org/mand_0.html",
+      "linkLabel": "Read full selected commentary free",
+      "rights": "Free reading through Swami Krishnananda’s official website; reproduction remains subject to rights-holder terms. Authorized physical edition through The Divine Life Society.",
+      "curriculum": "Selected commentary for Semester I Weeks 14–15. Distinguish textual interpretation from personal observation.",
+      "provenance": "Selected edition identified from Founder-supplied reference archive; access and print pathways reviewed December 22, 2026.",
+      "imageAlt": "Manuscript page of Māṇḍūkya Upaniṣad verses one through three in Sanskrit Devanagari script.",
+      "imageCaption": "Māṇḍūkya Upaniṣad verses 1–3, Sanskrit Devanagari manuscript image; not a modern edition cover.",
+      "imageCredit": "Ms Sarah Welch · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mandukya_Upanisad_verses_1-3,_Atharvaveda,_Sanskrit,_Devanagari.jpg",
+      "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Switched from Gaudapāda commentary manuscript to Māṇḍūkya Upaniṣad verses 1–3; source credited under CC BY-SA 4.0.",
+      "links": [
+        {
+          "label": "Read full selected commentary free",
+          "url": "https://www.swami-krishnananda.org/mand_0.html",
+          "type": "Official free text",
+          "featured": true
+        },
+        {
+          "label": "Order through The Divine Life Society",
+          "url": "https://www.dlshq.org/presta/books/338-mandukya-upanishad-ek14.html",
+          "type": "Publisher",
+          "featured": true
+        }
+      ],
+      "access": "open-access",
+      "catalogText": true,
+      "readingRole": "selected",
+      "brahmaSelected": true
+    },
+    {
+      "id": "autobiography-of-a-yogi",
+      "title": "Autobiography of a Yogi · Paramahansa Yogananda",
+      "sanskrit": "",
+      "collection": "Modern Vedānta & Devotional Study",
+      "summary": "Yogananda’s spiritual autobiography in its original 1946 text, a modern first-person account of spiritual learning, devotion and teacher–student relationships.",
+      "tags": [
+        "devotion",
+        "lineage",
+        "autobiography",
+        "Yogananda",
+        "Brahma’s selections",
+        "official edition"
+      ],
+      "edition": "Paramahansa Yogananda, Autobiography of a Yogi, original 1946 first-edition text. Crystal Clarity Publishers offers an original-edition reprint.",
+      "question": "How does spiritual autobiography illuminate the relationship between study, devotion and lived practice?",
+      "image": "assets/senses-sun.png",
+      "status": "Brahma’s selection · free original edition",
+      "url": "https://www.crystalclarity.com/pages/autobiography-of-a-yogi-paramhansa-yogananda",
+      "linkLabel": "Read original 1946 text free",
+      "rights": "The 1946 text is freely available from Crystal Clarity and Project Gutenberg in the United States. Later revised editions may differ and carry separate copyrights.",
+      "curriculum": "School-selected modern spiritual autobiography and supplementary lineage study; no fixed week assignment is asserted.",
+      "provenance": "Selected edition identified from Founder-supplied reference archive; access and print pathways reviewed December 22, 2026.",
+      "imageAlt": "Senses Yoga School sun mark used as a neutral study image; not the book cover.",
+      "imageCaption": "Senses Yoga School sun mark; neutral study image, not the edition cover.",
+      "imageCredit": "Senses Yoga School",
+      "imageSource": "https://www.sensesyoga.org/",
+      "imageLicense": null,
+      "imageChanges": "Displayed as a neutral school mark.",
+      "links": [
+        {
+          "label": "Read original 1946 text free",
+          "url": "https://www.crystalclarity.com/pages/autobiography-of-a-yogi-paramhansa-yogananda",
+          "type": "Publisher free text",
+          "featured": true
+        },
+        {
+          "label": "Order original 1946 text reprint",
+          "url": "https://www.crystalclarity.com/products/autobiography-of-a-yogi",
+          "type": "Publisher",
+          "featured": true
+        },
+        {
+          "label": "Download free · Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/7452",
+          "type": "Public-domain eBook",
+          "featured": true
+        }
+      ],
+      "access": "public-domain",
+      "catalogText": true,
+      "readingRole": "selected",
+      "brahmaSelected": true
+    },
+    {
+      "id": "ramayana",
+      "title": "Rāmāyaṇa & Mahābhārata · R. C. Dutt",
+      "sanskrit": "रामायण",
+      "collection": "Epic Study",
+      "summary": "Romesh Chunder Dutt’s condensed English verse retelling is an approachable entry into the epics. Read the fuller Shastri narrative and Goldman scholarship separately.",
+      "tags": [
+        "discernment",
+        "dharma",
+        "relationship",
+        "supporting edition",
+        "Brahma’s selections",
+        "Dutt",
+        "abridgment",
+        "Hanumān"
+      ],
+      "edition": "Romesh Chunder Dutt, The Ramayana and the Mahabharata: Condensed into English Verse. Free 1917 J. M. Dent edition; Brahma’s selected physical companion is the 1963 Everyman’s Library No. 403 reprint (J. M. Dent & Sons).",
+      "question": "What information, pressures, and responsibilities shape a choice?",
+      "image": "assets/ramayana-traditional.webp",
+      "status": "Brahma’s selected abridgment · free reading",
+      "url": "https://oll.libertyfund.org/titles/dutt-the-ramayana-and-the-mahabharata",
+      "linkLabel": "Read free · Dutt abridgment",
+      "rights": "The historical verse translation is public domain in the United States; the Online Library of Liberty provides free reading and downloads. The selected 1963 reprint may be found secondhand; stock varies. This is an abridgment, not the complete epic.",
+      "curriculum": "Supporting companion for Semester I Weeks 10–13. Do not transfer page references between Dutt, Shastri and Goldman.",
+      "provenance": "Dutt's 1917 digital edition and a 1963 physical reprint listing reviewed December 22, 2026. Selected physical edition previously specified by the Founder.",
+      "imageAlt": "Traditional painting of Rāma, Sītā, Lakṣmaṇa and Hanumān; contextual study artwork.",
+      "imageCaption": "Traditional painting of Rāma, Sītā, Lakṣmaṇa and Hanumān; contextual study artwork.",
+      "imageCredit": "Public-domain artwork via Wikimedia Commons",
+      "imageSource": "https://www.sensesyoga.org/#archetypes",
+      "imageLicense": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "imageChanges": "Displayed without cropping; existing school working images retain their prior credits.",
+      "links": [
+        {
+          "label": "Read free · Dutt abridgment",
+          "url": "https://oll.libertyfund.org/titles/dutt-the-ramayana-and-the-mahabharata",
+          "type": "Public-domain reading",
+          "featured": true
+        },
+        {
+          "label": "Find selected 1963 reprint (used)",
+          "url": "https://www.zvab.com/Ramayana-Mahabharata-condensed-English-verse-Romesh/32542151534/bd",
+          "type": "Secondhand listing",
+          "featured": true
+        }
+      ],
+      "access": "public-domain",
+      "catalogText": true,
+      "readingRole": "supporting",
+      "brahmaSelected": true
+    },
+    {
+      "id": "yoga-sutras",
+      "title": "Yoga Sūtras · Woods (1914)",
+      "sanskrit": "योगसूत्र",
+      "collection": "Classical Yoga",
+      "summary": "James Haughton Woods’s historical scholarly translation is a free reading companion, not Swami Satchidananda’s assigned commentary.",
+      "tags": [
+        "attention",
+        "practice",
+        "discernment",
+        "supporting edition"
       ],
       "edition": "Patañjali, The Yoga-System of Patañjali, translated by James Haughton Woods (Harvard University Press, 1914).",
       "question": "What changes when I observe before responding?",
       "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Patanjali_Yoga_Sutras_manuscript.jpg",
-      "status": "Open public-domain edition · free PDF",
+      "status": "Supporting translation · free PDF",
       "url": "https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft.pdf",
       "linkLabel": "Download the 1914 public-domain PDF",
       "rights": "Published in 1914 and available as a public-domain scan through Internet Archive. This historical translation may differ from the edition assigned in a specific course.",
-      "curriculum": "Follow the approved cohort reference sheet; no page or verse assignment is supplied here.",
+      "curriculum": "Supporting historical edition for Semester I Week 9. Keep sūtra numbers and distinct edition references.",
       "provenance": "Edition and PDF verified October 20, 2026 through the Internet Archive scan of the University of Toronto copy.",
       "imageAlt": "Yoga Sūtras manuscript, National Library of India; historical study image, not the assigned edition cover.",
       "imageCaption": "Yoga Sūtras manuscript, National Library of India; historical study image, not the assigned edition cover.",
@@ -41,7 +492,8 @@
         }
       ],
       "access": "public-domain",
-      "catalogText": true
+      "catalogText": true,
+      "readingRole": "supporting"
     },
     {
       "id": "bhagavad-gita",
@@ -88,23 +540,24 @@
     },
     {
       "id": "hatha",
-      "title": "Haṭha Yoga Pradīpikā",
+      "title": "Haṭha Yoga Pradīpikā · Pancham Sinh",
       "sanskrit": "हठयोगप्रदीपिका",
       "collection": "Haṭha Yoga & Prāṇāyāma",
-      "summary": "A traditional manual placing posture, breath, and other practices within a developing discipline. Study its historical language with context and appropriate teaching guidance.",
+      "summary": "Pancham Sinh’s 1914 translation is a free historical companion to Muktibodhananda’s assigned commentary. Study historical practices with appropriate guidance.",
       "tags": [
         "breath",
         "practice",
-        "discipline"
+        "discipline",
+        "supporting edition"
       ],
       "edition": "Svātmārāma, Haṭha Yoga Pradīpikā, translated by Pancham Sinh (1914).",
       "question": "How do preparation and repetition shape practice?",
       "image": "assets/hatha-pradipika-manuscript.webp",
-      "status": "Open public-domain edition · free text and PDF",
+      "status": "Supporting translation · free web text and PDF",
       "url": "https://sacred-texts.com/hin/hyp/index.htm",
       "linkLabel": "Read the 1914 Pancham Sinh edition",
       "rights": "The Pancham Sinh translation was published in 1914 and is public domain in the United States. Links lead to the Internet Sacred Text Archive and a public rare-book PDF.",
-      "curriculum": "Follow the approved cohort reference sheet; no page or verse assignment is supplied here.",
+      "curriculum": "Supporting historical translation for Semester I haṭha study; not a substitute for the assigned commentary.",
       "provenance": "Edition, translator, publication year, online text, and PDF access verified October 20, 2026.",
       "imageAlt": "Haṭha Yoga Pradīpikā manuscript, Schøyen Collection; nineteenth-century copy.",
       "imageCaption": "Haṭha Yoga Pradīpikā manuscript, Schøyen Collection; nineteenth-century copy.",
@@ -125,110 +578,29 @@
         }
       ],
       "access": "public-domain",
-      "catalogText": true
-    },
-    {
-      "id": "light-on-pranayama",
-      "title": "Light on Prāṇāyāma",
-      "sanskrit": "प्राणायाम दीपिका",
-      "collection": "Modern Practice Literature",
-      "summary": "B.K.S. Iyengar’s modern study of prāṇāyāma, used by the School for selected breath-study references. It remains copyrighted and should be borrowed or purchased through lawful channels.",
-      "tags": [
-        "breath",
-        "pranayama",
-        "practice",
-        "modern yoga"
-      ],
-      "edition": "B.K.S. Iyengar, Light on Prāṇāyāma: Prāṇāyāma Dīpikā. Unwin Paperbacks, 1983 reprint of the 1981 George Allen & Unwin first edition. ISBN 0-04-149060-6.",
-      "question": "How do precision, preparation, and observation shape a responsible breath practice?",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brahmin_practising_Recaka_in_Pranayama.jpg?width=900",
-      "status": "School reference edition verified · copyrighted modern work",
-      "url": "https://openlibrary.org/books/OL58926183M/Light_on_Pranayama",
-      "linkLabel": "Find or borrow through Open Library",
-      "rights": "The School holds a reference PDF in its internal Google Drive. The edition’s copyright page states that it is protected under the Berne Convention and may not be reproduced without permission. The public Library therefore provides lawful borrowing and publisher pathways rather than exposing the School’s Drive copy.",
-      "curriculum": "This is the verified School reference edition. When a course assigns a chapter or page, use this edition unless the instructor names another. Practice breath retention and advanced techniques only with appropriate instruction.",
-      "provenance": "The School’s reference copy was reviewed October 20, 2026. Title page, publication history, copyright notice, publisher, year, and ISBN were verified directly from the file.",
-      "imageAlt": "Historical 1851 lithograph showing pūraka, kumbhaka and recaka breathing practices; contextual art, not a B.K.S. Iyengar book cover.",
-      "imageCaption": "Historical illustration of pūraka, kumbhaka and recaka from Sophie Charlotte Belnos's The Sundhya (1851); not a Light on Prāṇāyāma edition cover.",
-      "imageCredit": "Sophie Charlotte Belnos · Day & Son lithograph · 1851 · public domain",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Brahmin_practising_Recaka_in_Pranayama.jpg",
-      "imageLicense": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "imageChanges": "Replaced unrelated Haṭha Yoga manuscript with a historical breathing-practice illustration; explicitly not the modern copyrighted cover.",
-      "links": [
-        {
-          "label": "Find or borrow legally",
-          "url": "https://openlibrary.org/books/OL58926183M/Light_on_Pranayama",
-          "type": "Library access"
-        },
-        {
-          "label": "Official publisher page",
-          "url": "https://harpercollins.co.uk/products/light-on-pranayama-the-definitive-guide-to-the-art-of-breathing-bks-iyengar",
-          "type": "Publisher"
-        }
-      ],
-      "access": "copyrighted",
-      "catalogText": true
-    },
-    {
-      "id": "ramayana",
-      "title": "The Rāmāyaṇa",
-      "sanskrit": "रामायण",
-      "collection": "Epic Study",
-      "summary": "A sustained narrative inquiry into relationship, duty, devotion, difficult choices, and their consequences. The school returns to the epic through reading, reflection, and practice.",
-      "tags": [
-        "discernment",
-        "dharma",
-        "relationship"
-      ],
-      "edition": "Vālmīki, The Rámáyan of Válmíki, translated by Ralph T. H. Griffith (public-domain historical edition).",
-      "question": "What information, pressures, and responsibilities shape a choice?",
-      "image": "assets/ramayana-traditional.webp",
-      "status": "Open public-domain edition · free PDF",
-      "url": "https://archive.org/download/ramayanamahabhar0000valm/ramayanamahabhar0000valm.pdf",
-      "linkLabel": "Download a public-domain Griffith edition",
-      "rights": "The linked historical English translation is public domain in the United States. It is a supplemental edition and does not replace the separate Goldman or Shastri readings named in internal assignments.",
-      "curriculum": "Semester I Week 12 reference sheet names separate Goldman and Shastri readings. Their pagination must remain separate. Exact assignments are retained in the internal reference sheet.",
-      "provenance": "Public-domain Griffith access verified October 20, 2026 through Internet Archive. The School preserves edition distinctions for assigned passages.",
-      "imageAlt": "Traditional painting of Rāma, Sītā, Lakṣmaṇa and Hanumān; contextual study artwork.",
-      "imageCaption": "Traditional painting of Rāma, Sītā, Lakṣmaṇa and Hanumān; contextual study artwork.",
-      "imageCredit": "Public-domain artwork via Wikimedia Commons",
-      "imageSource": "https://www.sensesyoga.org/#archetypes",
-      "imageLicense": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "imageChanges": "Displayed without cropping; existing school working images retain their prior credits.",
-      "links": [
-        {
-          "label": "Download public-domain PDF",
-          "url": "https://archive.org/download/ramayanamahabhar0000valm/ramayanamahabhar0000valm.pdf",
-          "type": "PDF"
-        },
-        {
-          "label": "Project Gutenberg Rāmāyaṇa selection",
-          "url": "https://www.gutenberg.org/ebooks/25965",
-          "type": "Free eBook"
-        }
-      ],
-      "access": "public-domain",
-      "catalogText": true
+      "catalogText": true,
+      "readingRole": "supporting"
     },
     {
       "id": "mandukya",
-      "title": "Māṇḍūkya Upaniṣad",
+      "title": "Māṇḍūkya Upaniṣad · historical edition",
       "sanskrit": "माण्डूक्योपनिषद्",
       "collection": "Upaniṣadic Study",
-      "summary": "A brief Upaniṣadic text studied in relation to consciousness, waking, dream, deep sleep, and Oṃ. Keep the primary text distinct from its accompanying interpretation.",
+      "summary": "A nineteenth-century study of Oṃ and the Māṇḍūkya Upaniṣad, available as a free historical reference. Compare with Krishnananda’s selected commentary.",
       "tags": [
         "consciousness",
         "dream",
-        "meditation"
+        "meditation",
+        "supporting edition"
       ],
       "edition": "Māṇḍūkya Upaniṣad in The Vedic Philosophy, or An Exposition of the Sacred and Mysterious Monosyllable (Aum), nineteenth-century public-domain scan.",
       "question": "How does this source describe consciousness, and what can I personally observe?",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandukya_Upanisad_verses_1-3%2C_Atharvaveda%2C_Sanskrit%2C_Devanagari.jpg?width=900",
-      "status": "Open public-domain edition · free PDF",
+      "status": "Supporting historical edition · free PDF",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_Vedic_philosophy%2C_or%2C_An_exposition_of_the_sacred_and_mysterious_monosyllable_%28Aum%29_%3B_The_M%C3%A2ndukya_Upanishad_%28text%29_%28IA_cu31924086366741%29.pdf",
       "linkLabel": "Download the public-domain PDF",
       "rights": "Wikimedia Commons identifies the scanned nineteenth-century volume as public domain. Students should keep this historical edition distinct from later translations and commentaries.",
-      "curriculum": "Follow the approved cohort reference sheet; no page or verse assignment is supplied here.",
+      "curriculum": "Supporting reading for Semester I Weeks 14–15; use the selected Krishnananda commentary for assigned references.",
       "provenance": "Public-domain file and Internet Archive provenance verified October 20, 2026 through Wikimedia Commons.",
       "imageAlt": "Manuscript page of Māṇḍūkya Upaniṣad verses one through three in Sanskrit Devanagari script.",
       "imageCaption": "Māṇḍūkya Upaniṣad verses 1–3, Sanskrit Devanagari manuscript image; not a modern edition cover.",
@@ -249,7 +621,8 @@
         }
       ],
       "access": "public-domain",
-      "catalogText": true
+      "catalogText": true,
+      "readingRole": "supporting"
     },
     {
       "id": "natya",
@@ -510,6 +883,46 @@
       ],
       "access": "open-access",
       "catalogText": true
+    },
+    {
+      "id": "yoga-nidra-school-guide",
+      "title": "Yoga Nidrā · Senses Yoga guide",
+      "sanskrit": "योगनिद्रा",
+      "collection": "School Guides",
+      "summary": "The school’s introductory guided-rest study guide, available as a supplementary resource for personal practice and reflection.",
+      "tags": [
+        "rest",
+        "practice",
+        "Yoga Nidra",
+        "supporting edition"
+      ],
+      "edition": "Senses Yoga, Yoga Nidra (2024), introductory school guide.",
+      "question": "What do I notice when I give attention to rest and awareness?",
+      "image": "assets/senses-sun.png",
+      "status": "School-created supporting guide · free PDF",
+      "url": "https://drive.google.com/file/d/1C-KPDDV17CWp9ooJfoEEHDpuz5nm6ARA/view?usp=drivesdk",
+      "linkLabel": "Read school guide free",
+      "rights": "© 2024 Senses Yoga. The school’s own public resource directory links to this guide for reading; further redistribution is subject to its copyright notice.",
+      "curriculum": "Supplementary school-created guide, not a replacement for assigned classical texts or mentored instruction.",
+      "provenance": "School-created PDF identified in Founder-supplied reference archive; existing public resource-directory link verified December 22, 2026.",
+      "imageAlt": "Senses Yoga School sun mark used as a neutral study image; not the book cover.",
+      "imageCaption": "Senses Yoga School sun mark; neutral study image, not the edition cover.",
+      "imageCredit": "Senses Yoga School",
+      "imageSource": "https://www.sensesyoga.org/",
+      "imageLicense": null,
+      "imageChanges": "Displayed as a neutral school mark.",
+      "links": [
+        {
+          "label": "Read free school guide",
+          "url": "https://drive.google.com/file/d/1C-KPDDV17CWp9ooJfoEEHDpuz5nm6ARA/view?usp=drivesdk",
+          "type": "School PDF",
+          "featured": true
+        }
+      ],
+      "access": "school-created",
+      "catalogText": false,
+      "readingRole": "supporting",
+      "brahmaSelected": false
     }
   ]
 }
