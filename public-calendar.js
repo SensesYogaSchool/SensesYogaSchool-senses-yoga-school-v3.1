@@ -8,7 +8,8 @@
     { title: "Prāṇa Circle · Free Livestream", place: "Online · Patreon", first: "2026-10-12", count: 5, hour: 19, minute: 0, duration: 60, kind: "Prāṇa Circle", onlineUrl: "https://www.patreon.com/collection/1228721", description: "Join with your email; no paid membership is required." }
   ];
   const venues = [
-    { name: "All Peoples campus · Church, Gathering Table & Darius Simmons Garden", address: "Church / Gathering Table: 2600 N 2nd St · Garden: 2571 N 2nd St, Milwaukee, WI 53212", destination: "All Peoples Gathering Lutheran Church, 2600 N 2nd St, Milwaukee, WI 53212", lat: 43.0651514, lon: -87.9127075, status: "Community campus and historical/recurring practice location. Verify the current class and entrance in the live calendar before traveling." },
+    { name: "1st and Wright Play Area", address: "2470 N 1st St, Milwaukee, WI 53212", lat: 43.06363, lon: -87.9107, directionsUrl: "https://maps.app.goo.gl/4puxeqQLWhmdmmtn9?g_st=ac", status: "January 2027 outdoor Yoga For Life · Mondays at 11:00 AM, January 4, 11, 18 and 25. Dress for the weather and bring what you need for your practice." },
+    { name: "All Peoples campus · Church, Gathering Table & Darius Simmons Garden", address: "Church / Gathering Table: 2600 N 2nd St · Garden: 2571 N 2nd St, Milwaukee, WI 53212", destination: "All Peoples Gathering Lutheran Church, 2600 N 2nd St, Milwaukee, WI 53212", lat: 43.0651514, lon: -87.9127075, status: "Community service campus and historical yoga venue. January Monday Yoga For Life meets at 1st and Wright Play Area instead." },
     { name: "YAGI Legacy Garden", address: "2713 W Richardson Pl, Milwaukee, WI 53208", lat: 43.0427251, lon: -87.9479783, status: "Garden stewardship venue. Confirm current public gatherings and weather-related changes in the live calendar." },
     { name: "Sherman Phoenix Marketplace", address: "3536 W Fond du Lac Ave, Milwaukee, WI 53216", lat: 43.0760668, lon: -87.9580842, status: "Historical Yoga for Life venue; future sessions are not confirmed here. Check the live calendar before visiting." },
     { name: "Scaling Wellness in Milwaukee (SWIM)", address: "831 N 27th St, Milwaukee, WI 53208", destination: "Scaling Wellness in Milwaukee, 831 N 27th St, Milwaukee, WI 53208", lat: 43.0452, lon: -87.9499, status: "Planned Yoga For Life eight-week in-kind hosted pilot for January 2027. Session dates and time are to be confirmed." },
@@ -16,7 +17,7 @@
     { name: "Milwaukee Public Library · Center Street Branch", address: "2727 W Fond du Lac Ave, Milwaukee, WI 53210", destination: "Milwaukee Public Library Center Street Branch, 2727 W Fond du Lac Ave, Milwaukee, WI 53210", lat: 43.067614, lon: -87.948207, status: "Yoga For Life Tuesday library series venue. November 24 and December dates have been requested; check the dated schedule and live calendar for reservation confirmation." }
   ];
   const locationList = document.getElementById("map-location-list");
-  const directions = place => "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(place.destination || place.address);
+  const directions = place => place.directionsUrl || ("https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(place.destination || place.address));
   if (locationList) {
     for (const place of venues) {
       const link = document.createElement("a");
