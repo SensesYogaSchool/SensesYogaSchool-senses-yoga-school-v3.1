@@ -1,4 +1,4 @@
-/* Senses Yoga School · reusable homepage announcement */
+/* Senses Yoga School · reusable page announcement */
 (() => {
   const render = (a) => {
   if (!a || !a.enabled || !a.id || (a.expiresAt && Date.now() >= Date.parse(a.expiresAt))) return;
@@ -37,10 +37,23 @@
   content.append(logo, eyebrow, heading, message, details, link);
   panel.append(content, close);
   document.body.append(panel);
-  window.setTimeout(() => {
-    if (document.visibilityState !== "visible" || (a.expiresAt && Date.now() >= Date.parse(a.expiresAt))) return;
+  // If a visitor opens the RSVP form in another tab, wait until they return.
+  const revealWhenVisible = () => {
+    if (a.expiresAt && Date.now() >= Date.parse(a.expiresAt)) {
+      document.removeEventListener("visibilitychange", revealWhenVisible);
+      panel.remove();
+      return;
+    }
+    if (document.visibilityState !== "visible") return;
+    document.removeEventListener("visibilitychange", revealWhenVisible);
+    try { if (localStorage.getItem(key)) { panel.remove(); return; } } catch (_) {}
     panel.hidden = false;
     markSeen();
+  };
+  link.addEventListener("click", () => { markSeen(); panel.remove(); });
+  window.setTimeout(() => {
+    document.addEventListener("visibilitychange", revealWhenVisible);
+    revealWhenVisible();
   }, Math.max(0, Number(a.delayMs) || 10000));
   };
   const endpoint = window.SENSES_ANNOUNCEMENT_FEED_URL;
