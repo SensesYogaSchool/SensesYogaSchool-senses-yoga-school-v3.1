@@ -78,6 +78,34 @@ body.invocation-visible #honor-gate{display:flex;position:fixed;inset:0;z-index:
 .community-milwaukee-place{margin:17px 0 0;color:#ffdc83;font:800 clamp(17px,2.2vw,26px)/1.25 "Cinzel",Georgia,serif;letter-spacing:.2em}
 @media(max-width:700px){.community-milwaukee-masthead{min-height:270px;padding:42px 18px}.community-milwaukee-image{object-position:55% center}.community-milwaukee-copy h1{font-size:clamp(32px,9vw,48px)}.community-milwaukee-place{letter-spacing:.12em}}
 </style>
+<style id="patreon-home-library">
+/* Full, uncropped Patreon-generated thumbnails, with editorial feature and recent classes. */
+.home-patreon-learning .patreon-community-feature{margin:clamp(24px,4vw,44px) 0 0;background:#fffaf0;border:1px solid #d6ba78;border-radius:14px;overflow:hidden;box-shadow:0 12px 34px rgba(51,36,59,.12)}
+.home-patreon-learning .patreon-community-feature>a{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;color:#320840;text-decoration:none}
+.home-patreon-learning .patreon-class-thumbnail{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:16/9;background:#241b29;overflow:hidden}
+.home-patreon-learning .patreon-class-thumbnail img{display:block;position:relative;z-index:1;width:100%;height:100%;max-width:none;object-fit:contain;object-position:center}
+.home-patreon-learning .patreon-thumbnail-fallback{position:absolute;inset:0;display:grid;place-items:center;padding:1rem;color:#f8eed9;text-align:center;font:600 1rem/1.4 "Cinzel",Georgia,serif}
+.home-patreon-learning .patreon-feature-copy{padding:clamp(20px,3.5vw,44px);min-width:0}
+.home-patreon-learning .patreon-feature-copy h3{font:600 clamp(1.55rem,3vw,2.4rem)/1.17 "Playfair Display SC",Georgia,serif;color:#320840;margin:.55rem 0 .8rem}
+.home-patreon-learning .patreon-feature-copy p:not(.patreon-class-meta){font-size:1.1rem;line-height:1.5;margin:0 0 1.2rem;color:#554b3e}
+.home-patreon-learning .patreon-recent-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:clamp(32px,5vw,55px) 0 16px}
+.home-patreon-learning .patreon-recent-heading h3{font:600 clamp(1.45rem,2.5vw,2rem)/1.2 "Playfair Display SC",Georgia,serif;color:#320840;margin:0}
+.home-patreon-learning .patreon-class-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.home-patreon-learning .patreon-class-card{display:flex;min-width:0;margin:0;padding:0}
+.home-patreon-learning .patreon-class-link{display:flex;flex-direction:column;width:100%;min-width:0;color:#33243b;text-decoration:none;background:#fffaf0;border:1px solid rgba(76,51,79,.18);border-radius:12px;overflow:hidden;box-shadow:0 5px 18px rgba(51,36,59,.08);transition:box-shadow .18s ease,transform .18s ease}
+.home-patreon-learning .patreon-class-copy{display:flex;flex-direction:column;flex:1;min-width:0;padding:clamp(16px,2vw,24px)}
+.home-patreon-learning .patreon-class-meta{margin:0;color:#745628;font:600 .86rem/1.45 "Crimson Text",Georgia,serif;letter-spacing:.01em}
+.home-patreon-learning .patreon-class-copy h3{font:600 clamp(1.18rem,2vw,1.4rem)/1.25 "Playfair Display SC",Georgia,serif;color:#320840;margin:.7rem 0;overflow-wrap:anywhere}
+.home-patreon-learning .patreon-class-copy>p:not(.patreon-class-meta){font:1.02rem/1.5 "Crimson Text",Georgia,serif;color:#554b3e;margin:0 0 1.25rem}
+.home-patreon-learning .patreon-class-cta{display:block;margin-top:auto;color:#320840;font:700 .95rem/1.4 "Crimson Text",Georgia,serif;text-decoration:underline;text-underline-offset:3px}
+.home-patreon-learning .patreon-library-actions{text-align:center;margin:clamp(24px,4vw,38px) 0 0}
+.home-patreon-learning .patreon-class-link:hover,.home-patreon-learning .patreon-community-feature>a:hover{background:#fff7e5}
+.home-patreon-learning .patreon-class-link:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(51,36,59,.15)}
+.home-patreon-learning .patreon-class-link:focus-visible,.home-patreon-learning .patreon-community-feature>a:focus-visible,.home-patreon-learning .patreon-recent-heading a:focus-visible{outline:3px solid #8a641f;outline-offset:3px}
+@media(max-width:900px){.home-patreon-learning .patreon-class-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.home-patreon-learning .patreon-community-feature>a,.home-patreon-learning .patreon-class-grid{grid-template-columns:1fr}.home-patreon-learning .patreon-feature-copy{padding:20px}.home-patreon-learning .patreon-recent-heading{align-items:flex-start;flex-direction:column;gap:4px}}
+@media(prefers-reduced-motion:reduce){.home-patreon-learning .patreon-class-link{transition:none}}
+</style>
 </head>
 <body>
 <div class="honor-gate" id="honor-gate" hidden role="dialog" aria-modal="true" aria-labelledby="honor-title">
@@ -160,14 +188,70 @@ body.invocation-visible #honor-gate{display:flex;position:fixed;inset:0;z-index:
   </div>
 </div></section>
 <section class="home-patreon-learning" aria-labelledby="home-patreon-title"><div class="wrap">
-  <div class="home-section-heading"><span class="eyebrow">Open Learning · Free Education</span><h2 id="home-patreon-title">Learn with us on Patreon.</h2><p>Our journal and free video education live on Patreon. Explore teachings, recorded lessons, reflections, and the evolving story of the school—at no cost to begin.</p><a class="button" href="https://www.patreon.com/c/SensesYoga" target="_blank" rel="noopener">Explore free videos &amp; the journal →</a></div>
-  <div class="patreon-post-grid">
-<a class="patreon-featured-post" href="https://www.patreon.com/SensesYoga/posts/heroic-yogi-day-173584995" target="_blank" rel="noopener"><img class="patreon-post-thumbnail" src="https://www.patreon.com/ig/card-teaser-image/post/173584995/landscape.png?v=1793130869000" alt="Patreon thumbnail for Heroic Yogi Day 130: Community Is Our Campus" loading="lazy" decoding="async" width="1200" height="675"/><span>Featured on Patreon · Day 130</span><h3>Community Is Our Campus — From Sādhana to Sevā</h3><p>School of Ecology · YAGI Garden at Garden Park · Milwaukee, Wisconsin.</p><b>Read the featured journal entry on Patreon →</b></a>
-
-<a href="https://www.patreon.com/SensesYoga/posts/heroic-yogi-day-169542581" target="_blank" rel="noopener"><img class="patreon-post-thumbnail" src="https://www.patreon.com/ig/card-teaser-image/post/169542581/landscape.png?v=1789425206000" alt="Day 121 — The Root Cycle Patreon post thumbnail" loading="lazy" decoding="async" width="1200" height="675"/><span>Day 121 · Week 11</span><h3>The Root Cycle: Reconciling Your Foundations with the Rāmāyaṇa</h3><p>Formation, inheritance, childhood conditions, discernment, and the question of what we consciously carry onward.</p><b>Read on Patreon →</b></a>
-<a href="https://www.patreon.com/SensesYoga/posts/day-120-cycles-168622429" target="_blank" rel="noopener"><img class="patreon-post-thumbnail" src="https://www.patreon.com/ig/card-teaser-image/post/168622429/landscape.png?v=1789425254000" alt="Day 120 — The Cycles That Make a Leader Patreon post thumbnail" loading="lazy" decoding="async" width="1200" height="675"/><span>Day 120</span><h3>The Cycles That Make a Leader</h3><p>Rāmāyaṇa, sādhana, memory, paramparā, and leadership as an ongoing responsibility of conscious action.</p><b>Read on Patreon →</b></a>
-<a href="https://www.patreon.com/SensesYoga/posts/heroic-yog-day-166135755" target="_blank" rel="noopener"><img class="patreon-post-thumbnail" src="https://www.patreon.com/ig/card-teaser-image/post/166135755/landscape.png?v=1786216263000" alt="Day 119 — Yoga Begins With Exploration Patreon post thumbnail" loading="lazy" decoding="async" width="1200" height="675"/><span>Day 119</span><h3>Yoga Begins With Exploration</h3><p>A lived inquiry into Yogaś citta-vṛtti-nirodhaḥ, presence, observation, and the space between thought and action.</p><b>Read on Patreon →</b></a>
-</div>
+  <div class="home-section-heading"><span class="eyebrow">Open Learning · Free Education</span><h2 id="home-patreon-title">Learn with us on Patreon.</h2><p>Our journal and free video education live on Patreon. Explore teachings, recorded lessons, reflections, and the evolving story of the school—at no cost to begin.</p></div>
+  <article class="patreon-community-feature">
+    <a href="https://www.patreon.com/SensesYoga/posts/heroic-yogi-day-173584995" target="_blank" rel="noopener noreferrer">
+      <div class="patreon-class-thumbnail"><img src="https://www.patreon.com/ig/card-teaser-image/post/173584995/landscape.png?v=1793130869000" alt="" loading="lazy" decoding="async" width="1200" height="675"/><span class="patreon-thumbnail-fallback" aria-hidden="true">Preview on Patreon</span></div>
+      <div class="patreon-feature-copy">
+        <p class="patreon-class-meta">Featured journal · Heroic Yogi Day 130</p>
+        <h3>Community Is Our Campus — From Sādhana to Sevā</h3>
+        <p>School of Ecology · YAGI Garden at Garden Park · Milwaukee, Wisconsin.</p>
+        <span class="patreon-class-cta">Read the featured journal on Patreon</span>
+      </div>
+    </a>
+  </article>
+  <div class="patreon-recent-heading"><h3>Latest classes</h3><a class="text-link" href="https://www.patreon.com/cw/SensesYoga/posts" target="_blank" rel="noopener noreferrer">View all posts on Patreon</a></div>
+  <div class="patreon-class-grid" aria-label="Recent Yoga For Life and philosophy classes">
+    <article class="patreon-class-card">
+      <a class="patreon-class-link" href="https://www.patreon.com/SensesYoga/posts/yoga-for-life-2-179668764" target="_blank" rel="noopener noreferrer">
+        <div class="patreon-class-thumbnail"><img src="https://www.patreon.com/ig/card-teaser-image/post/179668764/landscape.png?v=1798492998000" alt="" width="1200" height="675" loading="lazy" decoding="async"/><span class="patreon-thumbnail-fallback" aria-hidden="true">Preview on Patreon</span></div>
+        <div class="patreon-class-copy"><p class="patreon-class-meta">Yoga For Life <span aria-hidden="true">·</span> <time datetime="2026-12-28">December 28, 2026</time></p>
+          <h3>Yoga For Life | Winter Series — Agni Class, Part 2</h3><p>Digesting our karma: the fire of conscious action, the three guṇas, and observing how everyday choices shape our experience.</p><span class="patreon-class-cta">Explore the class on Patreon</span>
+        </div>
+      </a>
+    </article>
+    <article class="patreon-class-card">
+      <a class="patreon-class-link" href="https://www.patreon.com/SensesYoga/posts/hatha-yoga-part-179196111" target="_blank" rel="noopener noreferrer">
+        <div class="patreon-class-thumbnail"><img src="https://www.patreon.com/ig/card-teaser-image/post/179196111/landscape.png?v=1798069339000" alt="" width="1200" height="675" loading="lazy" decoding="async"/><span class="patreon-thumbnail-fallback" aria-hidden="true">Preview on Patreon</span></div>
+        <div class="patreon-class-copy"><p class="patreon-class-meta">Philosophy class <span aria-hidden="true">·</span> <time datetime="2026-12-23">December 23, 2026</time></p>
+          <h3>Hatha Yoga Pradīpikā | Part III — Beyond the Cultivation of Energy</h3><p>An audio study of prāṇa, the mind, preparation, and applying yogic knowledge to daily life.</p><span class="patreon-class-cta">Listen and study on Patreon</span>
+        </div>
+      </a>
+    </article>
+    <article class="patreon-class-card">
+      <a class="patreon-class-link" href="https://www.patreon.com/SensesYoga/posts/yoga-for-life-179563528" target="_blank" rel="noopener noreferrer">
+        <div class="patreon-class-thumbnail"><img src="https://www.patreon.com/ig/card-teaser-image/post/179563528/landscape.png?v=1798412385000" alt="" width="1200" height="675" loading="lazy" decoding="async"/><span class="patreon-thumbnail-fallback" aria-hidden="true">Preview on Patreon</span></div>
+        <div class="patreon-class-copy"><p class="patreon-class-meta">Yoga For Life <span aria-hidden="true">·</span> <time datetime="2026-12-22">December 22, 2026</time></p>
+          <h3>Yoga For Life | Agni (अग्नि) — Cultivating the Fire Within</h3><p>Winter practice exploring fire through mantra, movement, breath, meditation, and reflective journaling.</p><span class="patreon-class-cta">Explore the class on Patreon</span>
+        </div>
+      </a>
+    </article>
+    <article class="patreon-class-card">
+      <a class="patreon-class-link" href="https://www.patreon.com/SensesYoga/posts/day-136-you-are-179079059" target="_blank" rel="noopener noreferrer">
+        <div class="patreon-class-thumbnail"><img src="https://www.patreon.com/ig/card-teaser-image/post/179079059/landscape.png?v=1797970733000" alt="" width="1200" height="675" loading="lazy" decoding="async"/><span class="patreon-thumbnail-fallback" aria-hidden="true">Preview on Patreon</span></div>
+        <div class="patreon-class-copy"><p class="patreon-class-meta">Mantra class <span aria-hidden="true">·</span> <time datetime="2026-12-22">December 22, 2026</time></p>
+          <h3>Day 136 — You Are the Ocean | Mantra Sādhanā &amp; the Māṇḍūkya Upaniṣad</h3><p>A winter chanting practice and inquiry into Oṃ, consciousness, and the ocean of awareness.</p><span class="patreon-class-cta">Listen and practice on Patreon</span>
+        </div>
+      </a>
+    </article>
+    <article class="patreon-class-card">
+      <a class="patreon-class-link" href="https://www.patreon.com/SensesYoga/posts/hatha-yoga-union-178468626" target="_blank" rel="noopener noreferrer">
+        <div class="patreon-class-thumbnail"><img src="https://www.patreon.com/ig/card-teaser-image/post/178468626/landscape.png?v=1797449523000" alt="" width="1200" height="675" loading="lazy" decoding="async"/><span class="patreon-thumbnail-fallback" aria-hidden="true">Preview on Patreon</span></div>
+        <div class="patreon-class-copy"><p class="patreon-class-meta">Philosophy class <span aria-hidden="true">·</span> <time datetime="2026-12-16">December 16, 2026</time></p>
+          <h3>The Hatha Yoga Pradipika: The Union of Mind, Energy &amp; Self</h3><p>Study 02 explores the harmony of mind and vital energy, concentration, and the meaning of union.</p><span class="patreon-class-cta">Listen and study on Patreon</span>
+        </div>
+      </a>
+    </article>
+    <article class="patreon-class-card">
+      <a class="patreon-class-link" href="https://www.patreon.com/SensesYoga/posts/hatha-yoga-to-of-178380738" target="_blank" rel="noopener noreferrer">
+        <div class="patreon-class-thumbnail"><img src="https://www.patreon.com/ig/card-teaser-image/post/178380738/landscape.png?v=1797449874000" alt="" width="1200" height="675" loading="lazy" decoding="async"/><span class="patreon-thumbnail-fallback" aria-hidden="true">Preview on Patreon</span></div>
+        <div class="patreon-class-copy"><p class="patreon-class-meta">Philosophy class <span aria-hidden="true">·</span> <time datetime="2026-12-15">December 15, 2026</time></p>
+          <h3>The Hatha Yoga Pradipika: An Introduction to Hatha Yoga, Purification &amp; the Evolution of Self</h3><p>Study 01 introduces Hatha Yoga as a path of preparation, purification, discernment, and self-development.</p><span class="patreon-class-cta">Listen and study on Patreon</span>
+        </div>
+      </a>
+    </article>
+  </div>
+  <div class="patreon-library-actions"><a class="button" href="https://www.patreon.com/c/SensesYoga" target="_blank" rel="noopener noreferrer">Explore the free practice library on Patreon</a></div>
 </div></section>
 
 <section class="home-invitation"><div class="wrap"><span class="eyebrow">Find your place in the school</span><h2>Come practice, learn, create, or serve.</h2><div class="home-invitation-links"><a href="/calendar.html">Join a public practice <span>→</span></a><a href="/calendar.html#private-guidance">Request in-home Yoga For Life guidance <span>→</span></a><a href="/programs-workshops.html">Explore programs &amp; workshops <span>→</span></a><a href="/heroic-yogi-apprenticeship.html">Explore the Heroic Yogi pathway <span>→</span></a><a href="/serve.html">Take part in stewardship <span>→</span></a><a href="/partner.html">Build a partnership <span>→</span></a></div></div></section>
